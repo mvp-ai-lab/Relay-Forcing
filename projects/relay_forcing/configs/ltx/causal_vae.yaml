@@ -1,0 +1,47 @@
+# torchrun --nproc_per_node=8 train.py --config projects/relay_forcing/configs/ltx/causal_vae.yaml
+
+script: projects.relay_forcing.train_ltx_causal_vae
+run_name: ltx-causal-vae
+dataset: data/ltx-2.3-22b-231f
+manifest: manifests/decoder-crops.jsonl
+decoder_base: checkpoints/LTX-2.5/vae/ltx-2.5-video-vae-bf16.safetensors
+reference_base: checkpoints/LTX-2.3/ltx-2.3-22b-dev.safetensors
+optim: {lr: 4.0e-05, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+schedule:
+  warmup_steps: 50
+  total_steps: 1000
+  min_lr_ratio: 0.125
+groups: 3
+group_frames: 33
+crop_height: 256
+crop_width: 384
+held_out_modulus: 64
+training_steps: 1000
+global_batch_size: 16
+micro_batch_size: 1
+ema_decay: 0.99
+max_grad_norm: 1.0
+l1_weight: 1.0
+lpips_weight: 1.0
+temporal_weight: 1.0
+energy_weight: 2.0
+change_weight: 1.0
+regression_weight: 3.0
+regression_skip: 4
+boundary_width: 4
+boundary_weight: 2.0
+latent_weight: 4.0
+jump_probability: 0.5
+max_shift: 16.0
+colour: 0.03
+ramp_frames: 8
+fine_shift: 3.0
+detail: 0.15
+fsdp: {enabled: true, param_dtype: bfloat16, reduce_dtype: float32, cpu_offload: false, shard_size: null}
+grad_checkpointing: true
+seed: 20261010
+val_samples: 16
+log_interval: 10
+save_interval: 500
+val_interval: 500
+early_stop_hours: null

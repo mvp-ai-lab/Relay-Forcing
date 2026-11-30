@@ -1,0 +1,18 @@
+torch==2.11.0
+torchvision
+numpy>=1.26
+pillow>=10.0
+pyyaml>=6.0
+safetensors>=0.4.5
+peft>=0.14
+einops>=0.8
+ftfy>=6.1
+regex>=2024.0
+sentencepiece
+protobuf
+transformers==5.14.1
+lpips==0.1.4
+imageio-ffmpeg>=0.5
+wandb>=0.18
+decord
+ltx-core @ git+https://github.com/Lightricks/LTX-2.git@2d6e71c88be37b55a2dd698c2dff447edfbe5898#subdirectory=packages/ltx-core

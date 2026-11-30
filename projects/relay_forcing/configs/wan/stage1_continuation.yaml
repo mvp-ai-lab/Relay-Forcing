@@ -1,0 +1,36 @@
+# torchrun --nproc_per_node=8 train.py --config projects/relay_forcing/configs/wan/stage1_continuation.yaml
+# Stage 1 (Wan2.2-TI2V-5B): Bidirectional relay continuation
+
+script: projects.relay_forcing.train_wan_bidirectional_relay_continuation
+run_name: wan-stage1-continuation
+family: wan2.2-ti2v-5b
+dataset: data/wan2.2-ti2v-5b-229f
+student: checkpoints/SolarWM-Wan2.2-5B
+layout:
+  sink: 1
+  recent: 3
+  chunk: 3
+  stride: 4
+  group_latents: null
+trainable_parts: [trunk, camera]
+fitting: {type: condition_dropout, full: 0.8, no_camera: 0.1, 'null': 0.1}
+negative_prompt: ''
+time_shift: 5.0
+optim: {lr: 1.0e-05, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+schedule:
+  warmup_steps: 50
+  total_steps: 3300
+  min_lr_ratio: 0.0
+training_steps: 3300
+global_batch_size: 64
+micro_batch_size: 4
+ema_decay: 0.995
+max_grad_norm: 1.0
+fsdp: {enabled: true, param_dtype: bfloat16, reduce_dtype: float32, cpu_offload: false, shard_size: null}
+grad_checkpointing: true
+seed: 20260928
+log_interval: 10
+save_interval: 100
+val_interval: 100
+eval_cases: projects/relay_forcing/configs/eval/wan_15s.yaml
+early_stop_hours: null

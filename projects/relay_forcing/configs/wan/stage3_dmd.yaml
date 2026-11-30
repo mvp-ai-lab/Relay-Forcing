@@ -1,0 +1,45 @@
+# torchrun --nproc_per_node=8 train.py --config projects/relay_forcing/configs/wan/stage3_dmd.yaml
+# Stage 3 (Wan2.2-TI2V-5B): Vanilla 4-step DMD
+
+script: projects.relay_forcing.train_wan_homogeneous_dmd
+run_name: wan-stage3-dmd
+family: wan2.2-ti2v-5b
+dataset: data/wan2.2-ti2v-5b-229f
+student: runs/wan-stage2-rehearsal/exports/step-00001200/ema
+teacher: runs/wan-stage2-rehearsal/exports/step-00001200/ema
+fake: runs/wan-stage2-rehearsal/exports/step-00001200/ema
+layout:
+  sink: 1
+  recent: 3
+  chunk: 3
+  stride: 4
+  group_latents: null
+unroll:
+  anchors: 4
+  shift: 5.0
+history_mode: rehearsal
+trainable_parts: [trunk, camera]
+dmd:
+  real: {type: cfg, text: 7.0, camera: 2.0}
+  fake: {type: raw}
+  eps: 1.0e-05
+  time_shift: 5.0
+rehearsal_shift: 0.6
+trunk_optim: {lr: 2.0e-06, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+fake_optim: {lr: 1.0e-05, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+critic_steps_per_gen: 1
+student_camera_scale: 0.8
+negative_prompt: 色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走
+training_steps: 50
+global_batch_size: 64
+micro_batch_size: 4
+ema_decay: 0.98
+max_grad_norm: 10.0
+fsdp: {enabled: true, param_dtype: bfloat16, reduce_dtype: float32, cpu_offload: false, shard_size: null}
+grad_checkpointing: true
+seed: 20260928
+log_interval: 10
+save_interval: 50
+val_interval: 50
+eval_cases: projects/relay_forcing/configs/eval/wan_15s.yaml
+early_stop_hours: null

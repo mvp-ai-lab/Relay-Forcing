@@ -1,0 +1,59 @@
+# torchrun --nproc_per_node=8 train.py --config projects/relay_forcing/configs/ablations/head_scaling/l3_s8.yaml
+
+script: projects.relay_forcing.train_wan_unrolled_trajectory_distribution_matching
+run_name: wan-l3-s8
+family: wan2.2-ti2v-5b
+dataset: data/wan2.2-ti2v-5b-229f
+student: runs/wan-stage3-dmd/exports/step-00000050/ema
+teacher: runs/wan-stage2-rehearsal/exports/step-00001200/ema
+fake: runs/wan-stage3-dmd/exports/step-00000050/critic
+layout:
+  sink: 1
+  recent: 3
+  chunk: 3
+  stride: 4
+  group_latents: null
+unroll:
+  anchors: 1
+  slots: 8
+  shift: 5.0
+head: {type: parallel, layers: 3, taps: [1, 5, 9, 13, 17, 21, 25, 29], step_attention: true, two_tap_conv: true, group_size: 16, seed: 1019}
+initialize_head: true
+apt: {taps: [4, 8, 12, 15, 18, 22, 25, 29]}
+trainable_parts: [trunk, camera, head]
+objectives:
+- type: dmd
+  real: {type: cfg, text: 7.0, camera: 3.0}
+  fake: {type: raw}
+  score_path: ode
+  eps: 1.0e-05
+  time_shift: 5.0
+- type: apt_gan
+  lambda_d: 0.1
+  lambda_g: 0.1
+  stages: [4, 5, 6, 7]
+  fake_source: fake_fitting
+  q_min: 0.02
+  q_max: 0.98
+  loss_type: non_saturating
+rehearsal_shift: 0.6
+head_optim: {lr: 1.0e-05, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+disc_optim: {lr: 0.0001, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+trunk_optim: {lr: 2.0e-06, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+fake_optim: {lr: 1.0e-05, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+critic_steps_per_gen: 3
+student_camera_scale: 0.8
+negative_prompt: 色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走
+training_steps: 650
+global_batch_size: 64
+micro_batch_size: 4
+ema_decay: 0.98
+max_grad_norm: 10.0
+fsdp: {enabled: true, param_dtype: bfloat16, reduce_dtype: float32, cpu_offload: false, shard_size: null}
+grad_checkpointing: true
+seed: 20260928
+log_interval: 30
+save_interval: 50
+val_interval: 50
+eval_cases: projects/relay_forcing/configs/eval/wan_15s.yaml
+early_stop_hours: null

@@ -1,0 +1,2754 @@
+# 160-scene SANA-WM-Bench 60s evaluation cases for Wan2.2-TI2V-5B (80 Simple + 80 Hard, 961 frames).
+# Applies uniform camera_scale=0.5 to input translations at inference time; eval.py scores against unscaled GT.
+# Download assets with: hf download Efficient-Large-Model/SANA-WM-Bench --repo-type dataset --local-dir data/SANA-WM-Bench
+
+- case_id: simple__game_style_001
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_001.png
+  prompt: A first-person view of a desolate, arid landscape featuring a cluster of dilapidated structures under a gloomy, overcast sky. In the center, a modern golden sports car sits
+    parked on gravel, contrasting sharply with the surrounding decay. To the left, a rusted metal shack with a corrugated roof stands beside a skeletal, burnt-out vehicle frame. To the
+    right, a crumbling stucco building with dark, empty window frames completes the settlement. The ground is a mix of loose dirt, scattered stones, and sparse vegetation. Raindrops
+    speckle the foreground, indicating wet atmospheric conditions, while distant sand dunes fade into the hazy background.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_002
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_002.png
+  prompt: A first-person view from a rocky alpine summit overlooking a vast expanse of jagged mountain ranges receding into the distance. The foreground consists of rough, grey limestone
+    formations interspersed with clumps of dark green grass and loose gravel. Below the ridge, thick banks of white clouds drift through the valleys, partially obscuring the lower slopes
+    while distant peaks rise sharply against a clear, deep blue sky. Soft, directional sunlight illuminates the scene from the right, casting long shadows across the rugged terrain and
+    highlighting the textured surfaces of the stone. The atmosphere is crisp and expansive, emphasizing the immense scale and stillness of the high-altitude landscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_003
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_003.png
+  prompt: A first-person view of a dilapidated industrial warehouse interior, characterized by heavy shadows and dramatic shafts of sunlight piercing through broken window panes in the
+    background. To the left, a large concrete pillar is stained with deep red discoloration and flaking paint, standing adjacent to dark cylindrical barrels on the floor. The right side
+    of the room features a wall marked with dark graffiti and overgrown green vines creeping up from the ground near rusted machinery. Dust motes are visible within the light beams,
+    illuminating the gritty texture of the concrete floor and the decaying structural elements, creating a still and abandoned atmosphere.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_004
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_004.png
+  prompt: A first-person view from a high vantage point overlooking a dense urban skyline at sunset, where rows of mid-rise and high-rise buildings stretch toward a glowing horizon.
+    The foreground features the sharp edge of a rooftop, casting a dark triangular shadow over textured asphalt below. Skyscrapers rise in silhouette against an orange-to-purple gradient
+    sky, their glass and concrete surfaces catching the last warm light. Streets carve linear paths through the grid, flanked by uniformly spaced structures with flat roofs and rectangular
+    windows. No motion is visible; the scene is static, defined by geometric forms, layered depth, and the stillness of twilight settling over the cityscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_005
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_005.png
+  prompt: A first-person view from a cracked concrete rooftop overlooks a futuristic city skyline shrouded in low-lying mist under a gradient twilight sky. The foreground features a
+    weathered, gray surface with visible fissures and a metal railing running horizontally across the frame. In the distance, illuminated skyscrapers pierce through the haze, displaying
+    neon accents in purple and green, while one building glows warmly from internal lighting. A small aircraft hovers silently against the dusky horizon, adding subtle motion to the
+    otherwise still urban panorama. The atmosphere is calm and atmospheric, with soft ambient light casting gentle shadows across the scene.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_006
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_006.png
+  prompt: A first-person view of a sterile, futuristic laboratory interior defined by sleek white paneling and brushed metallic surfaces. The space features a prominent robotic arm mounted
+    on a central console, its articulated joints poised over a flat work surface. Holographic displays project complex blue schematics and data visualizations into the air above the
+    counter. To the left, various compact instruments and control interfaces line the wall, while a heavy, sealed doorway with rounded corners stands on the right. The lighting is cool
+    and diffuse, creating a clean, high-tech atmosphere with no visible movement or human presence.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_007
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_007.png
+  prompt: A first-person view of a high-altitude alpine ridge where sun-drenched snow blankets undulating terrain, casting long shadows across rocky outcrops and sparse, frost-laden
+    shrubs. Jagged peaks rise in the distance under a pale blue sky streaked with wispy clouds, their slopes etched with exposed granite and wind-sculpted drifts. The foreground reveals
+    textured snowfields interrupted by dark boulders and low-lying evergreen bushes dusted white, while the horizon dissolves into layered mountain ranges fading through atmospheric
+    haze. Sunlight glints off icy surfaces near the observer’s fixed vantage point, illuminating fine particulate snow suspended midair, suggesting recent wind activity without implying
+    motion beyond what is visually present.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_008
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_008.png
+  prompt: A first-person view of a rain-drenched jungle ruin where moss-covered stone pillars and crumbling masonry frame a muddy path leading toward distant, mist-shrouded hills. The
+    ground is slick with water, reflecting the overcast sky, while thick vines and leafy undergrowth cling to the weathered architecture. Raindrops streak vertically through the air,
+    visible against the dark, wet surfaces of the stone and foliage. In the immediate foreground, the tops of worn leather boots rest on the damp earth, anchoring the perspective. The
+    scene is defined by the textures of decaying stone, vibrant green moss, and the heavy, humid atmosphere of a forgotten, overgrown sanctuary.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_009
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_009.png
+  prompt: A first-person view of a sterile, industrial spaceship corridor lined with gray metal control panels and complex arrays of buttons, switches, and digital displays. An astronaut
+    in a white pressure suit floats horizontally in the center of the frame, reaching toward a console on the left wall while tethered gear hangs from their back. Various small objects,
+    including rectangular panels and cylindrical containers, drift freely in the zero-gravity environment, suspended mid-air around the central figure. The floor consists of segmented
+    metal plating leading toward a circular, reinforced bulkhead door in the distance. Overhead fluorescent lights cast a cool, clinical glow across the metallic surfaces, highlighting
+    the utilitarian design and the chaotic suspension of loose equipment within the confined, high-tech space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_010
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_010.png
+  prompt: A first-person view of a vibrant underwater reef ecosystem bathed in filtered sunlight penetrating the blue water column from above. The foreground is densely populated with
+    textured coral formations in shades of pink, yellow, and deep green, alongside swaying aquatic vegetation. A large sea turtle glides through the mid-ground, surrounded by schools
+    of small fish moving in various directions. The water exhibits a natural gradient from bright surface illumination to darker depths, with visible particulate matter suspended in
+    the fluid medium. The scene captures a static moment of marine life activity within a richly detailed coral habitat.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_011
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_011.png
+  prompt: A first-person view of a sterile, futuristic corridor characterized by gleaming white surfaces and brushed metallic accents. The perspective looks straight down a long, symmetrical
+    hallway where the floor is a seamless, reflective material bordered by raised metal strips. Rectangular light panels are recessed into the ceiling, casting an even, bright illumination
+    that eliminates deep shadows. On either side, large windows reveal adjacent compartments containing blue-lit digital interfaces and control panels. Vertical vents and technical access
+    doors are embedded in the walls, contributing to a high-tech, industrial aesthetic. The space is devoid of people or movement, presenting a static, clean environment with a strong
+    sense of depth leading to a distant vanishing point.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_012
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_012.png
+  prompt: A first-person view of a vibrant underwater coral reef teeming with diverse marine life and intricate geological formations. The foreground features large, textured brain corals
+    in earthy browns and reds, interspersed with delicate, fan-shaped gorgonians swaying gently in the current. Schools of silvery fish navigate through the complex architecture of branching
+    and plate corals, their movements fluid and synchronized. The background fades into a deep blue haze, suggesting significant depth, while shafts of sunlight penetrate the water,
+    casting dappled patterns on the reef's surface. The overall atmosphere is serene yet dynamic, highlighting the rich biodiversity and structural complexity of this submerged ecosystem.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_013
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_013.png
+  prompt: A first-person view of a broad, desolate urban avenue flanked by towering stone and glass high-rises under a dim, overcast sky. The foreground features a weathered asphalt
+    intersection marked by thick, cracked white crosswalk stripes, leading toward a vanishing point obscured by distant haze. Mature trees line both sides of the street, their dark foliage
+    contrasting with the rigid architectural geometry. Streetlights and traffic signals stand dormant along the curbs, while a few parked vehicles rest motionless in the distance. The
+    atmosphere is heavy and still, defined by muted tones, shadowed facades, and an absence of visible movement or human presence.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_014
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_014.png
+  prompt: A first-person view of a vast, abandoned industrial warehouse interior, where heavy steel support beams and rusted trusses span the high ceiling above a concrete floor littered
+    with scattered wooden planks and shattered glass. Natural light filters through broken skylights and large, multi-paned windows lining the far wall, illuminating peeling paint and
+    exposed brickwork on the decaying surfaces. The atmosphere is hazy and still, with dust motes suspended in the shafts of light that cut through the gloom. The observer remains fixed
+    in place, taking in the desolate expanse defined by structural decay, muted earth tones, and the silent, static arrangement of debris across the open space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_015
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_015.png
+  prompt: A first-person view of a sunlit coastal road paved with textured cobblestones, bordered by crashing ocean waves on the left and rocky cliffs with palm trees on the right. A
+    yellow sports car is positioned ahead in the left lane, while a dark sedan travels further up the curving road. To the right, a small yellow building sits near two standing figures
+    beside sparse shrubbery. The sky is bright blue with scattered clouds, casting sharp shadows from swaying palm fronds onto the road surface. Water droplets are visible across the
+    foreground, suggesting recent rain or spray, while the sea churns with white foam against jagged rocks along the shoreline.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_016
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_016.png
+  prompt: A first-person view of a cozy, dimly lit coffee shop interior, where rustic wooden tables and leather armchairs are arranged across a worn plank floor. Warm pendant lights
+    hang above the counter, illuminating copper espresso machines and glass display cases filled with pastries. Potted plants add greenery near the walls, while framed art and chalkboards
+    decorate the background. Open books and ceramic mugs rest on several tables, suggesting recent use. The space feels still and inviting, with soft shadows cast by lamps and overhead
+    fixtures enhancing the intimate, vintage atmosphere. No movement is present; the scene is entirely static and grounded in its detailed, tactile environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_017
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_017.png
+  prompt: A first-person view of a submerged cavern filled with towering stalactites and jagged rock formations, where dim blue light filters through the water to reveal a central figure
+    swimming away into the gloom. The environment features textured stone walls, hanging mineral deposits, and patches of yellow marine growth clinging to the rocky outcrops. Small fish
+    drift through the murky depths, their silhouettes barely visible against the shadowy backdrop. The scene is static except for the gentle movement of aquatic life, creating an atmosphere
+    of serene isolation within this underwater labyrinth. The lighting emphasizes the depth and scale of the cave system, highlighting its ancient, untouched nature.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_018
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_018.png
+  prompt: A first-person view of a wet, paved road winding through a vibrant coastal town under an overcast sky, with a glossy yellow sports car positioned directly ahead in the center
+    lane. The asphalt surface is slick with rain, creating mirror-like reflections of the surrounding architecture and grey clouds. To the left, pastel green buildings feature arched
+    windows and balconies, adorned with strings of colorful triangular flags stretching across the street. On the right, a structure with a thatched roof and wooden railings sits behind
+    a low stone wall, adjacent to a red stop sign. Distant palm trees and hazy mountains frame the horizon, while the diffused lighting emphasizes the saturation of the tropical setting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_019
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_019.png
+  prompt: A first-person view of a wide rural landscape under an overcast sky, where a dirt path splits the scene into distinct agricultural zones. To the left, dense green crops fill
+    the foreground, while a green tractor works in the distance on the golden fields. On the right, a fenced pasture contains grazing sheep and cattle scattered across the grass. A lone
+    figure in a hat walks away down the central path, framed by tall grasses on either side. The lighting is soft and diffused, casting a muted tone over the expansive, flat terrain
+    that stretches to the horizon.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__game_style_020
+  split: simple
+  image_path: data/SANA-WM-Bench/images/game_style_020.png
+  prompt: A first-person view of a sunlit medieval village square paved with uneven cobblestones, framed by rustic timber-framed cottages with thick thatched roofs casting sharp shadows
+    under a cloudless blue sky. Wooden carts with canvas canopies rest idle near weathered fences and stacked barrels, while a lone donkey stands tethered beside a stone well at the
+    center. A seated figure occupies a bench beneath leafy green trees, and distant chickens peck near a walking villager. The scene is static except for subtle leaf movement in the
+    breeze, emphasizing dry earth textures, aged wood grain, and warm ambient light bathing the tranquil, enclosed settlement.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/game_style_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_001
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_001.png
+  prompt: A first-person view of a bright, active kitchen centered on a stainless steel gas range where a large pot of vegetable soup simmers with rising steam and a skillet cooks seasoned
+    protein alongside sautéing vegetables. To the left, a thick wooden cutting board displays freshly chopped red bell peppers, zucchini rounds, carrots, and sliced onions next to a
+    chef's knife. Behind the stove, white countertops hold glass bowls of greens, bottles of olive oil, and a mortar and pestle near a large window that floods the space with natural
+    light and reveals a green garden outside. The scene is static yet alive with the visible heat and steam from the cooking food.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_002
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_002.png
+  prompt: A first-person view of a neatly organized home office desk positioned before a wooden bookshelf filled with colorful books, framed art, and decorative globes. The light wood
+    desk surface holds a large monitor displaying a misty mountain landscape, flanked by a potted succulent in terracotta, a ceramic mug, and a smartphone on the left, while a stack
+    of papers, a notebook with pens, and an articulated black desk lamp occupy the right. A dark felt mat centers a slim keyboard and ergonomic mouse beneath the screen. Natural light
+    streams from a window on the left, illuminating dust-free surfaces and casting soft shadows, creating a calm, studious atmosphere with no visible motion or human presence.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_003
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_003.png
+  prompt: A first-person view of a modern, minimalist bathroom featuring large-format gray tiles on the walls and floor, creating a seamless, monochromatic backdrop. To the left, a wall-mounted
+    white toilet sits beneath a dual-flush plate, adjacent to a floating wooden vanity topped with a rectangular white vessel sink and chrome fixtures. A large frameless mirror reflects
+    the opposite wall and a bright window, enhancing the sense of space. To the right, a glass-enclosed shower with a rainfall head and handheld sprayer is visible, its interior matching
+    the room’s gray tile scheme. Recessed ceiling lights provide even illumination, while a small towel hangs neatly beside the sink. The atmosphere is clean, calm, and meticulously
+    ordered, with no movement or occupants present.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_004
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_004.png
+  prompt: A first-person view of a formal conference room featuring a long, polished wooden table extending toward a large white projection screen mounted on the far wall. Rows of black
+    leather executive chairs line both sides of the table, each accompanied by a glass of water, notepad, and pen. The room is illuminated by recessed ceiling lights and natural light
+    filtering through large windows on the left, revealing a cityscape outside. The floor is covered in dark gray carpeting, and the walls are painted in neutral tones with minimal artwork.
+    The atmosphere is professional and orderly, with no visible movement or occupants.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_005
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_005.png
+  prompt: A first-person view of a clean, modern bathroom vanity area dominated by bright white tones and smooth surfaces. A rectangular white ceramic sink sits centrally beneath a large,
+    frameless mirror reflecting the opposite wall’s subway tiles and a glimpse of a shower space. To the left of the sink, a folded white waffle-texture towel rests on the countertop.
+    On the right, a wooden-handled toothbrush lies beside a tube of Colgate toothpaste atop a small circular dish, while a bar of soap sits in a separate matching dish nearby. The chrome
+    faucet gleams under even, diffused lighting, emphasizing the minimalist, hygienic atmosphere of the static scene.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_006
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_006.png
+  prompt: A first-person view of a sunlit living room where an open hardcover book rests on the cushioned arm of a beige armchair in the immediate foreground. To the left, a wooden side
+    table holds a steaming ceramic mug and a lamp with a textured shade, positioned near a large window that floods the space with warm natural light. The floor features polished wood
+    planks partially covered by a soft area rug. In the background, a plush sofa draped with a knit throw sits opposite a built-in white bookshelf filled with various books and decorative
+    items, creating a cozy, stationary domestic atmosphere defined by soft fabrics and warm tones.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_007
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_007.png
+  prompt: A first-person view of a serene library interior featuring a large wooden table in the immediate foreground, upon which rests an open hardcover book, a spiral notebook, and
+    a black pen. The perspective is fixed, looking past the study surface toward rows of tall, dark wood bookshelves densely packed with colorful volumes. Natural light streams through
+    high arched windows in the background, illuminating the scene with a soft, warm glow that highlights the texture of the wooden furniture and the orderly arrangement of the collection.
+    The atmosphere is quiet and studious, defined by the rich browns of the cabinetry and the muted tones of the book spines filling the architectural space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_008
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_008.png
+  prompt: A first-person view of a spacious, modern lounge featuring polished marble floors and recessed ceiling lights that cast a warm, ambient glow. In the immediate foreground, a
+    dark glass coffee table holds a vase of white calla lilies, a leather notebook, and a smartphone, positioned in front of a beige armchair. To the left, a large grey sectional sofa
+    rests on a patterned rug, facing the center of the room. The background reveals a sleek reception desk with vertical wood paneling and illuminated sconces, flanked by tall potted
+    plants. Large floor-to-ceiling windows line the far left wall, offering a view of exterior greenery and natural light.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_009
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_009.png
+  prompt: A first-person view of a modern art gallery interior featuring smooth grey concrete floors and stark white walls illuminated by ceiling track lighting. The space is divided
+    by structural pillars, creating distinct viewing areas for various artworks. On the left, a textured mixed-media sculpture sits on a black plinth near large abstract paintings with
+    blue and orange hues. In the center, a man in a dark suit stands facing a large canvas, while further back, two other figures walk away down a corridor toward more art. To the right,
+    framed photographs line the wall above a silver metallic sculpture on a tall black pedestal. The atmosphere is quiet and curated, emphasizing clean lines and professional exhibition
+    design.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_010
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_010.png
+  prompt: A first-person view inside a bright coffee shop featuring a long wooden counter topped with stainless steel surfaces and a large espresso machine emitting visible steam. Behind
+    the counter, a barista in a dark apron operates the machinery, while a customer in a blue jacket stands nearby facing a glass pastry display case. To the left, wooden shelves hold
+    rows of brown coffee bags and white ceramic cups beneath a large chalkboard menu listing drink options. Natural light floods the space through tall windows and a glass door on the
+    right, illuminating a person walking away with a shoulder bag. The scene captures a clean, modern interior with polished concrete floors and warm wood textures.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_011
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_011.png
+  prompt: A first-person view of a serene library interior featuring rows of tall wooden bookshelves filled with colorful spines, stretching into a deep central aisle. In the immediate
+    foreground, a polished wooden table holds an open notebook and a lit brass desk lamp, casting a warm glow on the surface. To the left, large multi-paned windows allow natural daylight
+    to flood the space, illuminating the carpeted floor and highlighting the architectural arches above the shelving units. The scene is static and peaceful, defined by the orderly arrangement
+    of books, the rich texture of the wood, and the quiet, studious atmosphere of the room.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_012
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_012.png
+  prompt: A first-person view from a dim interior room looking out through a wide open doorway onto a sunlit, paved street flanked by beige stone buildings with shuttered windows. The
+    foreground features a wooden easel holding a blank canvas with faint charcoal sketches, positioned beside a small stool on dark hardwood flooring. Bright daylight floods the street,
+    casting sharp shadows and illuminating the textured facades of the structures lining both sides. Two distant cars are parked along the right curb, and two small human figures stand
+    near the vanishing point under a clear blue sky. The scene is static, with no visible motion, emphasizing architectural symmetry and the contrast between shadowed interior and luminous
+    exterior.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_013
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_013.png
+  prompt: A first-person view of a sunlit bedroom with a low bed covered in rumpled sage green and beige linens in the foreground. To the left, a wooden nightstand holds a brass alarm
+    clock and a glass of water, sitting beneath a framed landscape print and a small woven wall hanging. A woven rug lies on the hardwood floor near the foot of the bed. Straight ahead,
+    a large double-hung window with sheer white curtains allows bright natural light to flood the room, revealing green trees outside. To the right, a wooden dresser supports a ceramic
+    lamp, a potted plant, and a stack of books. The walls are textured white plaster, and the overall atmosphere is warm, calm, and still.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_014
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_014.png
+  prompt: A first-person view from a wooden desk in a brightly lit classroom, where an open notebook and pen rest in the immediate foreground. Rows of empty light-brown wooden chairs
+    with metal frames face forward toward a large whiteboard displaying a projected presentation. Three students sit in the middle distance with their backs turned, focused on the screen
+    at the front of the room. The ceiling features a grid of fluorescent lights and ventilation grates, casting an even, artificial glow over the beige walls and orderly seating arrangement.
+    The perspective remains fixed, emphasizing the quiet, academic atmosphere and the structured layout of the educational space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_015
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_015.png
+  prompt: A first-person view of a quiet university lecture hall with tiered wooden desks stretching toward a large whiteboard covered in chemical equations and molecular diagrams. A
+    professor stands near the board, gesturing toward kinetic rate laws and Arrhenius expressions under bright overhead lighting. The room features warm wood paneling, recessed ceiling
+    lights, and rows of empty seats curving to the right. A silver pen rests on the nearest desk surface, its metallic sheen catching ambient light. The atmosphere is still and academic,
+    with no visible motion except the implied presence of instruction. Spatial depth is emphasized by receding rows and the curved architecture of the seating area.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_016
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_016.png
+  prompt: A first-person view from behind a polished wooden counter facing a barista operating a large stainless steel espresso machine in a warmly lit cafe. The machine dominates the
+    mid-ground with chrome surfaces reflecting overhead pendant lights, while a brown leather wallet rests in the immediate foreground on the counter. Behind the barista, a chalkboard
+    menu lists coffee and pastry options against a brick wall, and blurred figures of customers are visible near large windows in the background. The scene is defined by industrial textures,
+    warm ambient lighting, and a stationary perspective anchored at the service counter.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_017
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_017.png
+  prompt: A first-person view of a concert stage under preparation, where red theater seats recede into the background beneath a haze of atmospheric smoke and multicolored spotlights.
+    To the left, large wooden equipment cases with metal reinforcements sit open on the floor, revealing foam interiors and coiled cables. Center stage features a drum kit on a raised
+    platform, surrounded by microphone stands and audio gear. On the right, three guitars rest on stands near amplifiers, while crew members adjust lighting rigs and manage cabling.
+    The stage floor is dark and scuffed, reflecting the overhead lights, and the entire scene conveys a sense of organized activity in a large, empty auditorium.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_018
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_018.png
+  prompt: A first-person view down a long, brightly lit grocery store aisle flanked by tall metal shelving units densely packed with colorful cereal boxes and packaged goods. The polished
+    concrete floor reflects the overhead fluorescent strip lighting, creating a clean, sterile atmosphere that extends toward a distant vanishing point. A lone shopper in a blue jacket
+    pushes a cart away from the viewpoint, centered in the aisle, while an empty wire shopping cart sits abandoned on the left side near the foreground. The scene is static and orderly,
+    defined by repetitive product arrangements, uniform ceiling panels, and the symmetrical architecture of the retail space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_019
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_019.png
+  prompt: A first-person view of a vast industrial warehouse interior characterized by towering metal shelving units packed with cardboard boxes and palletized goods. The scene is illuminated
+    by overhead fluorescent lighting that reflects off the polished gray concrete floor marked with yellow safety lines. In the foreground, a yellow forklift is positioned centrally,
+    carrying a tall stack of brown boxes on its forks, while a worker in a high-visibility vest operates the machinery. To the left, another worker stands near a lower rack, and to the
+    right, a conveyor belt system runs parallel to the aisles. The atmosphere is organized and functional, defined by the repetitive geometry of the storage racks and the structured
+    arrangement of inventory.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__indoor_020
+  split: simple
+  image_path: data/SANA-WM-Bench/images/indoor_020.png
+  prompt: A first-person view of a grand, multi-level library interior featuring towering wooden bookshelves packed with colorful volumes and accessible by rolling ladders. The space
+    is defined by ornate architectural details, including high vaulted ceilings with decorative moldings, arched doorways, and intricate iron railings along the upper gallery. Natural
+    light floods the room through a large, arched stained-glass window at the far end and skylights above, illuminating rows of wooden study tables and chairs arranged on the stone-tiled
+    floor below. The atmosphere is one of classical elegance and scholarly quiet, with warm wood tones contrasting against the pale walls and soft ambient lighting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/indoor_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_001
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_001.png
+  prompt: A first-person view of a wide, sunlit urban intersection framed by modern glass-and-steel high-rises under a pale blue sky with wispy clouds. The foreground features textured
+    asphalt, tactile paving strips, and metal utility covers along a curved sidewalk edge. Two pedestrians walk away across a white-striped crosswalk toward the center of the frame,
+    while a silver hatchback moves rightward on the far lane. Traffic lights hang overhead, one displaying red. Bare trees line the median, and distant buildings fade into the horizon.
+    The scene is still except for the visible motion of the car, bathed in bright, even daylight that casts soft shadows and highlights clean architectural lines.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_002
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_002.png
+  prompt: A first-person view of a quiet European street corner bathed in warm sunlight, where cobblestone pavement curves gently between tall, ornate buildings with wrought-iron balconies
+    and shuttered windows. The architecture features beige stone facades, decorative cornices, and large ground-floor display windows, some flanked by potted plants. Shadows stretch
+    across the street from the right, cast by late afternoon sun under a clear blue sky. A lone pedestrian walks away on the sidewalk to the right, carrying bags, while a bicycle leans
+    against a building on the left. Street lamps and bollards line the path, and distant rooftops fade into the horizon, creating depth without motion or clutter.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_003
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_003.png
+  prompt: A first-person view of a historic European plaza centered on an ornate, multi-tiered stone fountain with flowing water cascading into its basin. The fountain features sculpted
+    figures and decorative carvings, surrounded by numerous pigeons resting on the wet cobblestones and fountain edges. Tall sandstone buildings with wrought-iron balconies and shuttered
+    windows frame the square, while a church tower with a clock face rises in the background. The overcast sky casts diffuse, even light across the scene, highlighting the damp texture
+    of the pavement and the aged patina of the architecture. The observer remains fixed, capturing the stillness of the space punctuated only by the gentle motion of falling water.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_004
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_004.png
+  prompt: A first-person view of a wide urban street from inside a vehicle, looking straight ahead through the windshield at an intersection marked by red traffic lights and green street
+    signs reading "4th Ave." The dashboard is visible in the foreground, featuring analog gauges with white numerals on black faces, flanked by air vents and trim. Outside, multi-story
+    buildings line both sides — modern glass-and-steel structures to the left, older brick facades to the right — with sidewalks, lampposts, and parked cars along the curbs. The road
+    surface is smooth asphalt with crisp white lane markings, stretching toward a distant vanishing point under bright, even daylight. No motion or people are visible; the scene is static,
+    clean, and architecturally ordered.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_005
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_005.png
+  prompt: A first-person view of a vast cobblestone plaza centered on an ornate equestrian statue atop a carved stone pedestal, flanked by symmetrical classical buildings with arched
+    ground floors and uniform windows under slate roofs. The sky is pale blue with scattered clouds, casting soft daylight across the scene. Pigeons rest on the pavement in the foreground,
+    while two pedestrians stroll near the statue’s iron fence. Behind the monument, a grand neoclassical building with columns and sculptural reliefs anchors the background. Trees line
+    the sides of the square, their green foliage contrasting with the beige stone architecture. The atmosphere is calm and open, with no visible motion beyond the stillness of the statues
+    and the quiet presence of distant figures.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_006
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_006.png
+  prompt: A first-person view of a rain-drenched urban street flanked by multi-story brick buildings with illuminated signage for pubs and shops, where the wet asphalt mirrors the warm
+    glow of streetlamps and vehicle headlights. The scene is defined by slick, reflective surfaces, dark building facades, and visible raindrops creating ripples in puddles along the
+    curb. Cars are positioned along the roadway, their taillights casting red reflections on the glistening pavement, while pedestrians holding umbrellas walk along the sidewalk to the
+    left. The atmosphere is moody and atmospheric, with overcast skies and diffused lighting enhancing the sense of dampness and quiet activity in this cityscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_007
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_007.png
+  prompt: A first-person view of a sunlit urban intersection framed by multi-story brick and stone apartment buildings with external fire escapes and large rectangular windows. The scene
+    features a paved asphalt road marked with white crosswalk stripes and directional arrows, flanked by concrete sidewalks and metal utility poles bearing traffic signals and pedestrian
+    crossing signs. A silver sedan and a blue hatchback are parked along the curb near the corner building, while leafy green trees line both sides of the street under a pale blue sky
+    with faint wisps of cloud. The lighting is bright and even, casting soft shadows that emphasize the textures of weathered masonry, smooth pavement, and metallic fixtures throughout
+    the static streetscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_008
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_008.png
+  prompt: A first-person view of a sleek modern building entrance with expansive floor-to-ceiling glass panels framed by brushed metal columns, revealing a minimalist interior with recessed
+    lighting and polished stone floors. Two transparent revolving doors stand at the threshold, their curved glass reflecting the bright daylight. A wide concrete sidewalk stretches
+    forward, where a solitary figure in a dark suit walks away toward the distant street, carrying a briefcase. A parked silver sedan rests near the curb under clear skies, while tall
+    urban structures line the background, their facades catching soft sunlight. The scene is still, bathed in crisp midday light, emphasizing clean lines, reflective surfaces, and open
+    urban space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_009
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_009.png
+  prompt: A first-person view of a towering glass skyscraper rising sharply into a vivid blue sky, its angular facade composed of reflective panels and geometric steel framing that catches
+    bright sunlight near the midsection. The base features polished granite cladding and large transparent windows revealing interior structural elements, while a cantilevered canopy
+    extends over the entrance plaza. Three distant figures stand on the paved foreground to the right, near two parked vehicles—one yellow, one dark—under scattered wispy clouds. The
+    scene is bathed in clear daylight with high contrast between the building’s metallic sheen and the deep azure atmosphere, emphasizing verticality and modern architectural precision
+    from a fixed, ground-level vantage point.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_010
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_010.png
+  prompt: A first-person view of a wet, paved night market aisle flanked by temporary vendor stalls and metal frames, where the slick ground reflects the warm glow of overhead string
+    lights and a single bulb illuminating a cooking station. To the left, a figure stands at a wooden counter preparing food, with visible steam drifting upward from pots and a charcoal
+    grill. Further down the path, another person walks away into the distance, their silhouette framed by the receding row of lights. The atmosphere is damp and dim, defined by the contrast
+    between the deep blue night sky and the artificial illumination casting long reflections on the textured pavement.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_011
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_011.png
+  prompt: A first-person view of a rain-slicked urban street at twilight, where wet asphalt and pavement mirror the glow of streetlamps, neon signs, and vehicle headlights. To the left,
+    brick buildings with large glass storefronts line the sidewalk, where pedestrians walk under red, blue, and yellow umbrellas, their reflections shimmering on the glossy ground. On
+    the right, modern and traditional facades frame the road, occupied by a black taxi and a sedan with illuminated headlights. The sky is overcast and gray, casting diffuse ambient
+    light that enhances the saturation of artificial illumination. Raindrops visibly strike the surface, creating concentric ripples in puddles, while distant traffic lights and building
+    windows add depth to the receding perspective.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_012
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_012.png
+  prompt: A first-person view from an elevated construction site shows two workers in orange vests and yellow hard hats handling steel beams on a concrete floor grid, with sparks flying
+    from cutting activity. A large yellow tower crane dominates the mid-ground, hoisting a steel bundle against a clear blue sky. To the left, rough concrete walls and rebar cages frame
+    the scene, while the background reveals a mix of modern high-rises under construction and older brick buildings along a sunlit street where vehicles are parked. Dust rises near the
+    crane’s load, indicating active work, and the entire scene is bathed in bright daylight with sharp shadows defining structural edges and urban depth.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_013
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_013.png
+  prompt: A first-person view of a modern urban intersection framed by sleek glass-and-steel high-rises, their reflective surfaces catching soft daylight and casting subtle shadows across
+    the scene. The asphalt road stretches forward with crisp white lane markings and crosswalk stripes, leading to a lone pedestrian mid-stride in a light blue jacket and dark pants.
+    To the right, a silver sedan and white van are parked along the curb beside young green trees and black traffic poles. The atmosphere is calm and orderly, with clean lines, smooth
+    textures, and even illumination suggesting late morning or early afternoon under a clear sky.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_014
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_014.png
+  prompt: A first-person view of a rain-drenched urban street at night, where slick pavement mirrors the glow of streetlights and vehicle taillights in shimmering streaks of red, yellow,
+    and cyan. The observer remains fixed on the sidewalk, facing down the road as a lone figure with an umbrella walks ahead, their silhouette softened by falling rain. Storefronts line
+    both sides, their windows dark or faintly lit, while distant headlights pierce through the misty haze. Raindrops ripple across puddles in the foreground, and the air carries a hazy,
+    atmospheric diffusion from ambient light sources, creating a moody, reflective urban scene defined by wet surfaces and muted nocturnal tones.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_015
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_015.png
+  prompt: A first-person view from a wooden park bench facing a paved path that curves gently to the left, flanked by dense green trees and shrubs with textured bark and sunlit leaves.
+    A black vintage lamppost stands prominently in the mid-ground on a grassy island, casting a soft shadow under bright daylight. Beyond the foliage, a distant city skyline of glass
+    and steel skyscrapers rises against a pale blue sky, their reflective surfaces catching the sun. The scene is still and serene, with no visible movement, emphasizing the contrast
+    between natural tranquility in the foreground and urban density in the background.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_016
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_016.png
+  prompt: A first-person view of a wide urban roadway flanked by towering glass skyscrapers reflecting bright daylight, with a sleek blue sports car positioned in the right lane ahead,
+    its glossy paint catching sunlight and casting a sharp shadow on the asphalt. A silver sedan travels further ahead in the left lane, while blurred pedestrians appear along sidewalks
+    bordered by low concrete barriers. The road surface shows motion blur streaks radiating outward, suggesting speed, yet the observer remains fixed. Sunlight bathes the scene in high
+    contrast, highlighting metallic textures, clean architectural lines, and the polished finish of vehicles against the deep blue sky.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_017
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_017.png
+  prompt: A first-person view of a sunlit urban plaza dominated by a massive, intersecting concrete and steel sculpture, with polished metallic surfaces reflecting the bright sky and
+    surrounding glass-facade skyscrapers. The ground is paved with large, light-gray stone tiles arranged in a geometric pattern, interspersed with modern wooden benches and young, leafy
+    trees casting soft shadows. Several yellow taxis are parked along the street edge, and a few pedestrians are visible—one walking toward the left, another seated on a bench, and a
+    third standing near the right, holding a device. The atmosphere is clear and calm, with strong daylight enhancing the crisp lines of the architecture and the sculptural form.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_018
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_018.png
+  prompt: A first-person view of a grand classical building facade constructed from warm beige stone, featuring ornate carvings of cherubs and floral motifs above a row of tall, arched
+    windows with dark wooden frames. The architecture displays intricate detailing, including decorative cornices and sculpted reliefs, creating a textured surface that catches the bright
+    sunlight. To the right, a paved courtyard extends towards a simpler, white-walled structure in the background. A solitary blue sedan is parked near the distant building, and two
+    small figures stand further back on the pavement. The scene is bathed in clear daylight, casting distinct shadows that accentuate the architectural depth and stone grain.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_019
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_019.png
+  prompt: A first-person view of a vast, paved plaza leading toward a towering glass skyscraper with a reflective blue-tinted facade that mirrors the clear sky above. The building’s
+    base features recessed entryways and vertical concrete piers, flanked by low hedges and minimalist planters. Two parked cars rest near the entrance, while two distant figures walk
+    along the far edge of the plaza. Sunlight casts sharp, elongated shadows across the smooth stone ground, emphasizing the clean geometric lines and modern materials. The atmosphere
+    is calm and open, with no visible motion except for the subtle play of light on glass surfaces.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_city_020
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_city_020.png
+  prompt: A first-person view of a paved pathway winding through a lush green park, flanked by rows of mature trees casting dappled shadows on the ground. The path, bordered by neatly
+    trimmed grass and occasional flowerbeds, curves gently into the distance where more trees and open lawns are visible. Two individuals walk side by side further down the path, while
+    another person jogs closer to the foreground, all moving at their own pace. The scene is bathed in bright sunlight, highlighting the vibrant greenery and creating a serene, inviting
+    atmosphere. The perspective remains fixed, capturing the tranquil layout and natural beauty of the park.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_city_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_001
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_001.png
+  prompt: A first-person view of a deep, rugged canyon where a turbulent river flows rapidly between towering rock walls. The water churns white as it rushes over submerged boulders,
+    carving a path through the steep, craggy terrain. Massive cliffs rise vertically on both sides, composed of fractured brown and gray stone with patches of green moss and sparse coniferous
+    trees clinging to ledges. The scene is illuminated by bright daylight, casting sharp shadows that accentuate the rough textures of the rock faces. In the immediate foreground, jagged
+    rocks frame the bottom of the view, anchoring the perspective high above the rushing current.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_002
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_002.png
+  prompt: A first-person view of a vast, flat grassland under a massive, turbulent supercell storm, where dark, swirling cloud textures dominate the upper visual field and intense lightning
+    bolts fracture the sky. The ground is covered in low, dark vegetation that stretches toward a distant horizon obscured by heavy rain curtains and atmospheric haze. A solitary human
+    silhouette stands motionless in the immediate foreground, facing the approaching weather system. The lighting is dramatic and high-contrast, with bright electrical discharges illuminating
+    the dense cloud base and casting a gloomy, ominous atmosphere over the expansive, open terrain.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_003
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_003.png
+  prompt: A first-person view of a narrow, muddy trail winding through a dense, rain-drenched tropical forest, where broad palm fronds and ferns crowd the path on both sides. Rain falls
+    visibly in vertical streaks, glistening on wet leaves and saturating the earthy ground littered with fallen branches and decaying foliage. The canopy overhead filters soft, diffused
+    light, creating a misty, humid atmosphere that blurs distant tree trunks into a green-gray haze. The scene is static except for the continuous descent of raindrops, emphasizing the
+    stillness of the observer anchored within this lush, water-heavy environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_004
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_004.png
+  prompt: A first-person view of an expansive golden savanna under a pale blue sky, where dry grasses ripple in the wind and scattered acacia trees dot the horizon. In the midground,
+    a herd of zebras moves leftward across the frame, their striped coats contrasting with the ochre terrain, while a small group of giraffes stands still near a lone tree on the right,
+    their long necks silhouetted against the open plain. Dust hangs faintly in the air behind the zebras, suggesting recent motion. The scene is bathed in bright, even daylight, emphasizing
+    the texture of the grass and the spatial depth between foreground animals and distant treeline.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_005
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_005.png
+  prompt: A first-person view looking directly upward into a dense canopy of autumn trees, where thick dark trunks radiate outward from the center like spokes on a wheel, framing a bright
+    blue sky. The foliage displays a vibrant mix of fiery reds, burnt oranges, and golden yellows, creating a textured ceiling that filters the intense sunlight. Several loose maple
+    leaves are suspended in mid-air against the light, appearing frozen in their descent through the crisp atmosphere. The scene is defined by the high contrast between the shadowed
+    bark and the brilliant, sun-drenched leaves, capturing a static moment of natural beauty with a clear focus on the vertical depth of the forest.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_006
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_006.png
+  prompt: A first-person view of a narrow dirt hiking trail winding through a dense deciduous forest, flanked by tall trees with rough, textured bark and a canopy of vibrant green leaves.
+    The ground is uneven, covered with dry brown leaves, exposed roots, and scattered rocks that disrupt the path's surface. Sunlight filters through the overhead foliage, casting dappled
+    patterns of light and shadow across the earth and lower vegetation. The scene is static and serene, with the path leading straight ahead into the deeper woods, creating a sense of
+    enclosed natural depth defined by the surrounding trunks and lush undergrowth.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_007
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_007.png
+  prompt: A first-person view of a pristine alpine lake bordered by jagged, snow-capped mountain peaks under a bright blue sky with wispy clouds. The water is exceptionally still, creating
+    a near-perfect mirror reflection of the rugged terrain and white summits above. Scattered chunks of floating ice drift gently on the surface near the rocky shoreline, contrasting
+    with the deep blue hue of the water. The foreground consists of uneven, dark stones and patches of melting snow along the bank. Sunlight illuminates the high-altitude landscape,
+    highlighting the textures of the rock faces and the crisp clarity of the atmosphere surrounding the frozen peaks.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_008
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_008.png
+  prompt: A first-person view of a vast, open field dominated by tall, golden-green grasses swaying in the wind, creating visible waves and texture across the landscape. The foreground
+    is filled with dense, sunlit stalks bending uniformly, while the mid-ground extends into a flat, expansive plain that meets a distant horizon line. Above, a bright blue sky is scattered
+    with fluffy white cumulus clouds, casting soft shadows over the rolling terrain. In the far distance, low-lying hills and a thin band of dark trees define the edge of the visible
+    world, all under clear, natural daylight.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_009
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_009.png
+  prompt: A first-person view of a damp forest floor covered in vibrant green moss, scattered with dry brown oak leaves and various fungal growths. In the immediate foreground, a cluster
+    of pale beige mushrooms with slender stems rises centrally, flanked to the left by smaller orange-capped fungi and to the right by a distinct red mushroom cap. A shelf-like bracket
+    fungus with concentric gray and white rings grows from a decaying log in the lower right corner. The background blurs into a dense array of vertical tree trunks and soft foliage,
+    creating a shallow depth of field that emphasizes the detailed textures of the moss and damp wood under diffused natural lighting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_010
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_010.png
+  prompt: A first-person view of a shallow, clear stream winding through a dense, verdant forest, with moss-covered rocks lining the banks and scattered across the streambed. Tall trees
+    with thick trunks rise on both sides, their leafy canopies filtering soft, diffused daylight that illuminates the water’s gentle flow over smooth stones. Ferns and undergrowth thrive
+    along the damp soil, while patches of vibrant green moss cling to boulders and fallen logs. The scene is still except for the visible movement of water rippling downstream, creating
+    a tranquil, immersive woodland atmosphere defined by rich textures, layered greens, and natural serenity.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_011
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_011.png
+  prompt: A first-person view of a narrow dirt path winding through a dense, sun-dappled forest, where tall oak trees with textured bark rise on either side, their branches forming a
+    leafy canopy overhead. The ground is scattered with fallen autumn leaves in shades of brown and orange, interspersed with patches of green moss and low-lying shrubs. Sunlight filters
+    through the foliage, casting soft shadows and illuminating sections of the trail ahead. The scene is still and quiet, with no visible movement except for the subtle play of light
+    across the forest floor. The path recedes into the distance, flanked by thick undergrowth and mature trees, creating a sense of depth and enclosure within the woodland setting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_012
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_012.png
+  prompt: A first-person view of a narrow dirt path winding through a dense, sun-dappled forest, where tall trees with moss-covered trunks rise on both sides to form a leafy green canopy
+    overhead. The ground is carpeted with ferns, shrubs, and fallen branches, while patches of sunlight filter through the foliage, casting soft shadows across the trail. The air appears
+    still and humid, with no visible movement except for the gentle sway of leaves in an unseen breeze. The scene is rich in texture—rough bark, velvety moss, crumbly soil—and bathed
+    in natural daylight that enhances the vibrant greens and earthy browns of this secluded woodland corridor.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_013
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_013.png
+  prompt: A first-person view of a powerful waterfall cascading down a moss-covered rock face into a vibrant turquoise pool, surrounded by dense tropical vegetation including ferns and
+    tall palms. The water crashes with visible force, creating white foam and mist at the base where it meets the clear, rippling stream. Large, wet boulders line the immediate foreground,
+    partially submerged in the shallow, flowing water. The scene is illuminated by soft, diffused daylight filtering through the thick canopy above, highlighting the lush green textures
+    and the dynamic movement of the falling water against the static, rugged cliffside.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_014
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_014.png
+  prompt: A first-person view of a vast, rolling grassland stretching toward a distant horizon under a dynamic sky filled with scattered cumulus clouds. Golden-brown grasses dominate
+    the foreground, swaying gently in an unseen breeze, their feathery tips catching soft daylight. The terrain undulates subtly, revealing no paths, structures, or human traces. Above,
+    numerous small dark specks—birds—are suspended mid-flight across the blue expanse, adding life to the open atmosphere. Lighting is even and natural, suggesting late morning or early
+    afternoon, with shadows minimal and diffuse. The scene conveys stillness punctuated only by the implied motion of wind through grass and birds aloft, framed from a fixed, ground-level
+    vantage point.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_015
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_015.png
+  prompt: A first-person view of a snow-covered forest path flanked by dense evergreen and deciduous trees heavily laden with fresh white snow. The ground is blanketed in smooth, undisturbed
+    powder except for faint parallel tracks receding into the distance, suggesting prior passage. Sunlight filters weakly through the canopy, casting soft blue-gray shadows and illuminating
+    frost-laden branches that arch overhead. The sky above is pale and overcast, diffusing light evenly across the scene. Textures range from rough bark to crystalline snow clinging
+    to needles and twigs. No motion is present; the air appears still, cold, and silent, emphasizing the静谧 of a winter woodland at rest.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_016
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_016.png
+  prompt: A first-person view inside a vast, sculpted ice cave where translucent blue walls curve overhead in frozen waves, their surfaces etched with striations and bubbles that catch
+    the diffused light filtering from distant openings. The ground beneath is a mix of wet gravel, scattered ice shards, and shallow puddles reflecting the cavern’s cool glow. In the
+    mid-distance, a solitary human figure stands silhouetted against the deeper tunnel ahead, emphasizing the scale of the icy architecture. No motion is visible; the scene is still,
+    defined by crystalline textures, layered depth, and an atmosphere of serene, glacial cold.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_017
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_017.png
+  prompt: A first-person view of a serene alpine lake at dawn, where jagged mountain peaks rise symmetrically across the water’s edge, their snow-dusted ridges mirrored perfectly in
+    the glassy surface. A thin veil of mist hovers just above the lake, softening the transition between water and forested slopes. The foreground is strewn with smooth, dark stones
+    and pebbles along the shore, interspersed with tufts of green grass. Dense evergreen forests cloak the lower mountain flanks on both sides, while the sky glows with pastel hues of
+    pink and orange near the horizon, fading into pale blue overhead. The scene is utterly still, with no visible motion except the subtle drift of fog.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_018
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_018.png
+  prompt: A first-person view of a vast, frozen seascape dominated by a large, fractured ice floe stretching across the foreground. The ice surface is textured with ridges, cracks, and
+    scattered snowdrifts, contrasting sharply with the deep blue, calm ocean water surrounding it. In the middle distance, a massive, jagged iceberg rises prominently from the sea, its
+    white and pale blue facets catching the bright sunlight. The horizon is lined with faint, distant landforms or ice shelves under a clear, pale blue sky with wispy cirrus clouds.
+    The scene is static, bathed in crisp daylight, emphasizing the stark beauty and stillness of the polar environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_019
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_019.png
+  prompt: A first-person view of a vast, arid volcanic landscape characterized by jagged ridges and a prominent crater-like depression in the mid-ground. The terrain is composed of dark,
+    rough-textured basalt rock and loose scree, with sparse, dry vegetation clinging to the foreground slopes. Rolling hills and distant mountain ranges stretch toward a hazy horizon
+    under a pale blue sky with thin, scattered clouds. Shadows cast by the uneven topography suggest bright, directional sunlight, highlighting the intricate geological formations and
+    deep crevices. The scene is entirely static, devoid of any visible movement or life, emphasizing the desolate, timeless nature of this rugged environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: simple__outdoor_nature_020
+  split: simple
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_020.png
+  prompt: A first-person view of a vast volcanic landscape dominated by dark, solidified lava flows stretching toward distant mountain ridges under a pale blue sky. The foreground features
+    jagged, black basaltic rock formations interspersed with patches of gray ash and soil, while multiple plumes of white steam rise steadily from fissures across the midground, indicating
+    residual geothermal activity. Faint orange glows are visible within some cracks, suggesting lingering heat beneath the cooled surface. The terrain slopes gently upward toward rugged,
+    barren hills in the background, their surfaces textured with erosion patterns and sparse vegetation. Lighting is bright and even, casting soft shadows that accentuate the rough topography
+    and layered depth of the scene.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_smooth_60s/sanawm_export_v2/outdoor_nature_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_001
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_001.png
+  prompt: A first-person view of a desolate, arid landscape featuring a cluster of dilapidated structures under a gloomy, overcast sky. In the center, a modern golden sports car sits
+    parked on gravel, contrasting sharply with the surrounding decay. To the left, a rusted metal shack with a corrugated roof stands beside a skeletal, burnt-out vehicle frame. To the
+    right, a crumbling stucco building with dark, empty window frames completes the settlement. The ground is a mix of loose dirt, scattered stones, and sparse vegetation. Raindrops
+    speckle the foreground, indicating wet atmospheric conditions, while distant sand dunes fade into the hazy background.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_002
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_002.png
+  prompt: A first-person view from a rocky alpine summit overlooking a vast expanse of jagged mountain ranges receding into the distance. The foreground consists of rough, grey limestone
+    formations interspersed with clumps of dark green grass and loose gravel. Below the ridge, thick banks of white clouds drift through the valleys, partially obscuring the lower slopes
+    while distant peaks rise sharply against a clear, deep blue sky. Soft, directional sunlight illuminates the scene from the right, casting long shadows across the rugged terrain and
+    highlighting the textured surfaces of the stone. The atmosphere is crisp and expansive, emphasizing the immense scale and stillness of the high-altitude landscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_003
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_003.png
+  prompt: A first-person view of a dilapidated industrial warehouse interior, characterized by heavy shadows and dramatic shafts of sunlight piercing through broken window panes in the
+    background. To the left, a large concrete pillar is stained with deep red discoloration and flaking paint, standing adjacent to dark cylindrical barrels on the floor. The right side
+    of the room features a wall marked with dark graffiti and overgrown green vines creeping up from the ground near rusted machinery. Dust motes are visible within the light beams,
+    illuminating the gritty texture of the concrete floor and the decaying structural elements, creating a still and abandoned atmosphere.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_004
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_004.png
+  prompt: A first-person view from a high vantage point overlooking a dense urban skyline at sunset, where rows of mid-rise and high-rise buildings stretch toward a glowing horizon.
+    The foreground features the sharp edge of a rooftop, casting a dark triangular shadow over textured asphalt below. Skyscrapers rise in silhouette against an orange-to-purple gradient
+    sky, their glass and concrete surfaces catching the last warm light. Streets carve linear paths through the grid, flanked by uniformly spaced structures with flat roofs and rectangular
+    windows. No motion is visible; the scene is static, defined by geometric forms, layered depth, and the stillness of twilight settling over the cityscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_005
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_005.png
+  prompt: A first-person view from a cracked concrete rooftop overlooks a futuristic city skyline shrouded in low-lying mist under a gradient twilight sky. The foreground features a
+    weathered, gray surface with visible fissures and a metal railing running horizontally across the frame. In the distance, illuminated skyscrapers pierce through the haze, displaying
+    neon accents in purple and green, while one building glows warmly from internal lighting. A small aircraft hovers silently against the dusky horizon, adding subtle motion to the
+    otherwise still urban panorama. The atmosphere is calm and atmospheric, with soft ambient light casting gentle shadows across the scene.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_006
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_006.png
+  prompt: A first-person view of a sterile, futuristic laboratory interior defined by sleek white paneling and brushed metallic surfaces. The space features a prominent robotic arm mounted
+    on a central console, its articulated joints poised over a flat work surface. Holographic displays project complex blue schematics and data visualizations into the air above the
+    counter. To the left, various compact instruments and control interfaces line the wall, while a heavy, sealed doorway with rounded corners stands on the right. The lighting is cool
+    and diffuse, creating a clean, high-tech atmosphere with no visible movement or human presence.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_007
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_007.png
+  prompt: A first-person view of a high-altitude alpine ridge where sun-drenched snow blankets undulating terrain, casting long shadows across rocky outcrops and sparse, frost-laden
+    shrubs. Jagged peaks rise in the distance under a pale blue sky streaked with wispy clouds, their slopes etched with exposed granite and wind-sculpted drifts. The foreground reveals
+    textured snowfields interrupted by dark boulders and low-lying evergreen bushes dusted white, while the horizon dissolves into layered mountain ranges fading through atmospheric
+    haze. Sunlight glints off icy surfaces near the observer’s fixed vantage point, illuminating fine particulate snow suspended midair, suggesting recent wind activity without implying
+    motion beyond what is visually present.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_008
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_008.png
+  prompt: A first-person view of a rain-drenched jungle ruin where moss-covered stone pillars and crumbling masonry frame a muddy path leading toward distant, mist-shrouded hills. The
+    ground is slick with water, reflecting the overcast sky, while thick vines and leafy undergrowth cling to the weathered architecture. Raindrops streak vertically through the air,
+    visible against the dark, wet surfaces of the stone and foliage. In the immediate foreground, the tops of worn leather boots rest on the damp earth, anchoring the perspective. The
+    scene is defined by the textures of decaying stone, vibrant green moss, and the heavy, humid atmosphere of a forgotten, overgrown sanctuary.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_009
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_009.png
+  prompt: A first-person view of a sterile, industrial spaceship corridor lined with gray metal control panels and complex arrays of buttons, switches, and digital displays. An astronaut
+    in a white pressure suit floats horizontally in the center of the frame, reaching toward a console on the left wall while tethered gear hangs from their back. Various small objects,
+    including rectangular panels and cylindrical containers, drift freely in the zero-gravity environment, suspended mid-air around the central figure. The floor consists of segmented
+    metal plating leading toward a circular, reinforced bulkhead door in the distance. Overhead fluorescent lights cast a cool, clinical glow across the metallic surfaces, highlighting
+    the utilitarian design and the chaotic suspension of loose equipment within the confined, high-tech space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_010
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_010.png
+  prompt: A first-person view of a vibrant underwater reef ecosystem bathed in filtered sunlight penetrating the blue water column from above. The foreground is densely populated with
+    textured coral formations in shades of pink, yellow, and deep green, alongside swaying aquatic vegetation. A large sea turtle glides through the mid-ground, surrounded by schools
+    of small fish moving in various directions. The water exhibits a natural gradient from bright surface illumination to darker depths, with visible particulate matter suspended in
+    the fluid medium. The scene captures a static moment of marine life activity within a richly detailed coral habitat.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_011
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_011.png
+  prompt: A first-person view of a sterile, futuristic corridor characterized by gleaming white surfaces and brushed metallic accents. The perspective looks straight down a long, symmetrical
+    hallway where the floor is a seamless, reflective material bordered by raised metal strips. Rectangular light panels are recessed into the ceiling, casting an even, bright illumination
+    that eliminates deep shadows. On either side, large windows reveal adjacent compartments containing blue-lit digital interfaces and control panels. Vertical vents and technical access
+    doors are embedded in the walls, contributing to a high-tech, industrial aesthetic. The space is devoid of people or movement, presenting a static, clean environment with a strong
+    sense of depth leading to a distant vanishing point.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_012
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_012.png
+  prompt: A first-person view of a vibrant underwater coral reef teeming with diverse marine life and intricate geological formations. The foreground features large, textured brain corals
+    in earthy browns and reds, interspersed with delicate, fan-shaped gorgonians swaying gently in the current. Schools of silvery fish navigate through the complex architecture of branching
+    and plate corals, their movements fluid and synchronized. The background fades into a deep blue haze, suggesting significant depth, while shafts of sunlight penetrate the water,
+    casting dappled patterns on the reef's surface. The overall atmosphere is serene yet dynamic, highlighting the rich biodiversity and structural complexity of this submerged ecosystem.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_013
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_013.png
+  prompt: A first-person view of a broad, desolate urban avenue flanked by towering stone and glass high-rises under a dim, overcast sky. The foreground features a weathered asphalt
+    intersection marked by thick, cracked white crosswalk stripes, leading toward a vanishing point obscured by distant haze. Mature trees line both sides of the street, their dark foliage
+    contrasting with the rigid architectural geometry. Streetlights and traffic signals stand dormant along the curbs, while a few parked vehicles rest motionless in the distance. The
+    atmosphere is heavy and still, defined by muted tones, shadowed facades, and an absence of visible movement or human presence.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_014
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_014.png
+  prompt: A first-person view of a vast, abandoned industrial warehouse interior, where heavy steel support beams and rusted trusses span the high ceiling above a concrete floor littered
+    with scattered wooden planks and shattered glass. Natural light filters through broken skylights and large, multi-paned windows lining the far wall, illuminating peeling paint and
+    exposed brickwork on the decaying surfaces. The atmosphere is hazy and still, with dust motes suspended in the shafts of light that cut through the gloom. The observer remains fixed
+    in place, taking in the desolate expanse defined by structural decay, muted earth tones, and the silent, static arrangement of debris across the open space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_015
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_015.png
+  prompt: A first-person view of a sunlit coastal road paved with textured cobblestones, bordered by crashing ocean waves on the left and rocky cliffs with palm trees on the right. A
+    yellow sports car is positioned ahead in the left lane, while a dark sedan travels further up the curving road. To the right, a small yellow building sits near two standing figures
+    beside sparse shrubbery. The sky is bright blue with scattered clouds, casting sharp shadows from swaying palm fronds onto the road surface. Water droplets are visible across the
+    foreground, suggesting recent rain or spray, while the sea churns with white foam against jagged rocks along the shoreline.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_016
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_016.png
+  prompt: A first-person view of a cozy, dimly lit coffee shop interior, where rustic wooden tables and leather armchairs are arranged across a worn plank floor. Warm pendant lights
+    hang above the counter, illuminating copper espresso machines and glass display cases filled with pastries. Potted plants add greenery near the walls, while framed art and chalkboards
+    decorate the background. Open books and ceramic mugs rest on several tables, suggesting recent use. The space feels still and inviting, with soft shadows cast by lamps and overhead
+    fixtures enhancing the intimate, vintage atmosphere. No movement is present; the scene is entirely static and grounded in its detailed, tactile environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_017
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_017.png
+  prompt: A first-person view of a submerged cavern filled with towering stalactites and jagged rock formations, where dim blue light filters through the water to reveal a central figure
+    swimming away into the gloom. The environment features textured stone walls, hanging mineral deposits, and patches of yellow marine growth clinging to the rocky outcrops. Small fish
+    drift through the murky depths, their silhouettes barely visible against the shadowy backdrop. The scene is static except for the gentle movement of aquatic life, creating an atmosphere
+    of serene isolation within this underwater labyrinth. The lighting emphasizes the depth and scale of the cave system, highlighting its ancient, untouched nature.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_018
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_018.png
+  prompt: A first-person view of a wet, paved road winding through a vibrant coastal town under an overcast sky, with a glossy yellow sports car positioned directly ahead in the center
+    lane. The asphalt surface is slick with rain, creating mirror-like reflections of the surrounding architecture and grey clouds. To the left, pastel green buildings feature arched
+    windows and balconies, adorned with strings of colorful triangular flags stretching across the street. On the right, a structure with a thatched roof and wooden railings sits behind
+    a low stone wall, adjacent to a red stop sign. Distant palm trees and hazy mountains frame the horizon, while the diffused lighting emphasizes the saturation of the tropical setting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_019
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_019.png
+  prompt: A first-person view of a wide rural landscape under an overcast sky, where a dirt path splits the scene into distinct agricultural zones. To the left, dense green crops fill
+    the foreground, while a green tractor works in the distance on the golden fields. On the right, a fenced pasture contains grazing sheep and cattle scattered across the grass. A lone
+    figure in a hat walks away down the central path, framed by tall grasses on either side. The lighting is soft and diffused, casting a muted tone over the expansive, flat terrain
+    that stretches to the horizon.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__game_style_020
+  split: hard
+  image_path: data/SANA-WM-Bench/images/game_style_020.png
+  prompt: A first-person view of a sunlit medieval village square paved with uneven cobblestones, framed by rustic timber-framed cottages with thick thatched roofs casting sharp shadows
+    under a cloudless blue sky. Wooden carts with canvas canopies rest idle near weathered fences and stacked barrels, while a lone donkey stands tethered beside a stone well at the
+    center. A seated figure occupies a bench beneath leafy green trees, and distant chickens peck near a walking villager. The scene is static except for subtle leaf movement in the
+    breeze, emphasizing dry earth textures, aged wood grain, and warm ambient light bathing the tranquil, enclosed settlement.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/game_style_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_001
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_001.png
+  prompt: A first-person view of a bright, active kitchen centered on a stainless steel gas range where a large pot of vegetable soup simmers with rising steam and a skillet cooks seasoned
+    protein alongside sautéing vegetables. To the left, a thick wooden cutting board displays freshly chopped red bell peppers, zucchini rounds, carrots, and sliced onions next to a
+    chef's knife. Behind the stove, white countertops hold glass bowls of greens, bottles of olive oil, and a mortar and pestle near a large window that floods the space with natural
+    light and reveals a green garden outside. The scene is static yet alive with the visible heat and steam from the cooking food.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_002
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_002.png
+  prompt: A first-person view of a neatly organized home office desk positioned before a wooden bookshelf filled with colorful books, framed art, and decorative globes. The light wood
+    desk surface holds a large monitor displaying a misty mountain landscape, flanked by a potted succulent in terracotta, a ceramic mug, and a smartphone on the left, while a stack
+    of papers, a notebook with pens, and an articulated black desk lamp occupy the right. A dark felt mat centers a slim keyboard and ergonomic mouse beneath the screen. Natural light
+    streams from a window on the left, illuminating dust-free surfaces and casting soft shadows, creating a calm, studious atmosphere with no visible motion or human presence.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_003
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_003.png
+  prompt: A first-person view of a modern, minimalist bathroom featuring large-format gray tiles on the walls and floor, creating a seamless, monochromatic backdrop. To the left, a wall-mounted
+    white toilet sits beneath a dual-flush plate, adjacent to a floating wooden vanity topped with a rectangular white vessel sink and chrome fixtures. A large frameless mirror reflects
+    the opposite wall and a bright window, enhancing the sense of space. To the right, a glass-enclosed shower with a rainfall head and handheld sprayer is visible, its interior matching
+    the room’s gray tile scheme. Recessed ceiling lights provide even illumination, while a small towel hangs neatly beside the sink. The atmosphere is clean, calm, and meticulously
+    ordered, with no movement or occupants present.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_004
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_004.png
+  prompt: A first-person view of a formal conference room featuring a long, polished wooden table extending toward a large white projection screen mounted on the far wall. Rows of black
+    leather executive chairs line both sides of the table, each accompanied by a glass of water, notepad, and pen. The room is illuminated by recessed ceiling lights and natural light
+    filtering through large windows on the left, revealing a cityscape outside. The floor is covered in dark gray carpeting, and the walls are painted in neutral tones with minimal artwork.
+    The atmosphere is professional and orderly, with no visible movement or occupants.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_005
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_005.png
+  prompt: A first-person view of a clean, modern bathroom vanity area dominated by bright white tones and smooth surfaces. A rectangular white ceramic sink sits centrally beneath a large,
+    frameless mirror reflecting the opposite wall’s subway tiles and a glimpse of a shower space. To the left of the sink, a folded white waffle-texture towel rests on the countertop.
+    On the right, a wooden-handled toothbrush lies beside a tube of Colgate toothpaste atop a small circular dish, while a bar of soap sits in a separate matching dish nearby. The chrome
+    faucet gleams under even, diffused lighting, emphasizing the minimalist, hygienic atmosphere of the static scene.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_006
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_006.png
+  prompt: A first-person view of a sunlit living room where an open hardcover book rests on the cushioned arm of a beige armchair in the immediate foreground. To the left, a wooden side
+    table holds a steaming ceramic mug and a lamp with a textured shade, positioned near a large window that floods the space with warm natural light. The floor features polished wood
+    planks partially covered by a soft area rug. In the background, a plush sofa draped with a knit throw sits opposite a built-in white bookshelf filled with various books and decorative
+    items, creating a cozy, stationary domestic atmosphere defined by soft fabrics and warm tones.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_007
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_007.png
+  prompt: A first-person view of a serene library interior featuring a large wooden table in the immediate foreground, upon which rests an open hardcover book, a spiral notebook, and
+    a black pen. The perspective is fixed, looking past the study surface toward rows of tall, dark wood bookshelves densely packed with colorful volumes. Natural light streams through
+    high arched windows in the background, illuminating the scene with a soft, warm glow that highlights the texture of the wooden furniture and the orderly arrangement of the collection.
+    The atmosphere is quiet and studious, defined by the rich browns of the cabinetry and the muted tones of the book spines filling the architectural space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_008
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_008.png
+  prompt: A first-person view of a spacious, modern lounge featuring polished marble floors and recessed ceiling lights that cast a warm, ambient glow. In the immediate foreground, a
+    dark glass coffee table holds a vase of white calla lilies, a leather notebook, and a smartphone, positioned in front of a beige armchair. To the left, a large grey sectional sofa
+    rests on a patterned rug, facing the center of the room. The background reveals a sleek reception desk with vertical wood paneling and illuminated sconces, flanked by tall potted
+    plants. Large floor-to-ceiling windows line the far left wall, offering a view of exterior greenery and natural light.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_009
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_009.png
+  prompt: A first-person view of a modern art gallery interior featuring smooth grey concrete floors and stark white walls illuminated by ceiling track lighting. The space is divided
+    by structural pillars, creating distinct viewing areas for various artworks. On the left, a textured mixed-media sculpture sits on a black plinth near large abstract paintings with
+    blue and orange hues. In the center, a man in a dark suit stands facing a large canvas, while further back, two other figures walk away down a corridor toward more art. To the right,
+    framed photographs line the wall above a silver metallic sculpture on a tall black pedestal. The atmosphere is quiet and curated, emphasizing clean lines and professional exhibition
+    design.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_010
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_010.png
+  prompt: A first-person view inside a bright coffee shop featuring a long wooden counter topped with stainless steel surfaces and a large espresso machine emitting visible steam. Behind
+    the counter, a barista in a dark apron operates the machinery, while a customer in a blue jacket stands nearby facing a glass pastry display case. To the left, wooden shelves hold
+    rows of brown coffee bags and white ceramic cups beneath a large chalkboard menu listing drink options. Natural light floods the space through tall windows and a glass door on the
+    right, illuminating a person walking away with a shoulder bag. The scene captures a clean, modern interior with polished concrete floors and warm wood textures.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_011
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_011.png
+  prompt: A first-person view of a serene library interior featuring rows of tall wooden bookshelves filled with colorful spines, stretching into a deep central aisle. In the immediate
+    foreground, a polished wooden table holds an open notebook and a lit brass desk lamp, casting a warm glow on the surface. To the left, large multi-paned windows allow natural daylight
+    to flood the space, illuminating the carpeted floor and highlighting the architectural arches above the shelving units. The scene is static and peaceful, defined by the orderly arrangement
+    of books, the rich texture of the wood, and the quiet, studious atmosphere of the room.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_012
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_012.png
+  prompt: A first-person view from a dim interior room looking out through a wide open doorway onto a sunlit, paved street flanked by beige stone buildings with shuttered windows. The
+    foreground features a wooden easel holding a blank canvas with faint charcoal sketches, positioned beside a small stool on dark hardwood flooring. Bright daylight floods the street,
+    casting sharp shadows and illuminating the textured facades of the structures lining both sides. Two distant cars are parked along the right curb, and two small human figures stand
+    near the vanishing point under a clear blue sky. The scene is static, with no visible motion, emphasizing architectural symmetry and the contrast between shadowed interior and luminous
+    exterior.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_013
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_013.png
+  prompt: A first-person view of a sunlit bedroom with a low bed covered in rumpled sage green and beige linens in the foreground. To the left, a wooden nightstand holds a brass alarm
+    clock and a glass of water, sitting beneath a framed landscape print and a small woven wall hanging. A woven rug lies on the hardwood floor near the foot of the bed. Straight ahead,
+    a large double-hung window with sheer white curtains allows bright natural light to flood the room, revealing green trees outside. To the right, a wooden dresser supports a ceramic
+    lamp, a potted plant, and a stack of books. The walls are textured white plaster, and the overall atmosphere is warm, calm, and still.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_014
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_014.png
+  prompt: A first-person view from a wooden desk in a brightly lit classroom, where an open notebook and pen rest in the immediate foreground. Rows of empty light-brown wooden chairs
+    with metal frames face forward toward a large whiteboard displaying a projected presentation. Three students sit in the middle distance with their backs turned, focused on the screen
+    at the front of the room. The ceiling features a grid of fluorescent lights and ventilation grates, casting an even, artificial glow over the beige walls and orderly seating arrangement.
+    The perspective remains fixed, emphasizing the quiet, academic atmosphere and the structured layout of the educational space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_015
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_015.png
+  prompt: A first-person view of a quiet university lecture hall with tiered wooden desks stretching toward a large whiteboard covered in chemical equations and molecular diagrams. A
+    professor stands near the board, gesturing toward kinetic rate laws and Arrhenius expressions under bright overhead lighting. The room features warm wood paneling, recessed ceiling
+    lights, and rows of empty seats curving to the right. A silver pen rests on the nearest desk surface, its metallic sheen catching ambient light. The atmosphere is still and academic,
+    with no visible motion except the implied presence of instruction. Spatial depth is emphasized by receding rows and the curved architecture of the seating area.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_016
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_016.png
+  prompt: A first-person view from behind a polished wooden counter facing a barista operating a large stainless steel espresso machine in a warmly lit cafe. The machine dominates the
+    mid-ground with chrome surfaces reflecting overhead pendant lights, while a brown leather wallet rests in the immediate foreground on the counter. Behind the barista, a chalkboard
+    menu lists coffee and pastry options against a brick wall, and blurred figures of customers are visible near large windows in the background. The scene is defined by industrial textures,
+    warm ambient lighting, and a stationary perspective anchored at the service counter.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_017
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_017.png
+  prompt: A first-person view of a concert stage under preparation, where red theater seats recede into the background beneath a haze of atmospheric smoke and multicolored spotlights.
+    To the left, large wooden equipment cases with metal reinforcements sit open on the floor, revealing foam interiors and coiled cables. Center stage features a drum kit on a raised
+    platform, surrounded by microphone stands and audio gear. On the right, three guitars rest on stands near amplifiers, while crew members adjust lighting rigs and manage cabling.
+    The stage floor is dark and scuffed, reflecting the overhead lights, and the entire scene conveys a sense of organized activity in a large, empty auditorium.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_018
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_018.png
+  prompt: A first-person view down a long, brightly lit grocery store aisle flanked by tall metal shelving units densely packed with colorful cereal boxes and packaged goods. The polished
+    concrete floor reflects the overhead fluorescent strip lighting, creating a clean, sterile atmosphere that extends toward a distant vanishing point. A lone shopper in a blue jacket
+    pushes a cart away from the viewpoint, centered in the aisle, while an empty wire shopping cart sits abandoned on the left side near the foreground. The scene is static and orderly,
+    defined by repetitive product arrangements, uniform ceiling panels, and the symmetrical architecture of the retail space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_019
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_019.png
+  prompt: A first-person view of a vast industrial warehouse interior characterized by towering metal shelving units packed with cardboard boxes and palletized goods. The scene is illuminated
+    by overhead fluorescent lighting that reflects off the polished gray concrete floor marked with yellow safety lines. In the foreground, a yellow forklift is positioned centrally,
+    carrying a tall stack of brown boxes on its forks, while a worker in a high-visibility vest operates the machinery. To the left, another worker stands near a lower rack, and to the
+    right, a conveyor belt system runs parallel to the aisles. The atmosphere is organized and functional, defined by the repetitive geometry of the storage racks and the structured
+    arrangement of inventory.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__indoor_020
+  split: hard
+  image_path: data/SANA-WM-Bench/images/indoor_020.png
+  prompt: A first-person view of a grand, multi-level library interior featuring towering wooden bookshelves packed with colorful volumes and accessible by rolling ladders. The space
+    is defined by ornate architectural details, including high vaulted ceilings with decorative moldings, arched doorways, and intricate iron railings along the upper gallery. Natural
+    light floods the room through a large, arched stained-glass window at the far end and skylights above, illuminating rows of wooden study tables and chairs arranged on the stone-tiled
+    floor below. The atmosphere is one of classical elegance and scholarly quiet, with warm wood tones contrasting against the pale walls and soft ambient lighting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/indoor_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_001
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_001.png
+  prompt: A first-person view of a wide, sunlit urban intersection framed by modern glass-and-steel high-rises under a pale blue sky with wispy clouds. The foreground features textured
+    asphalt, tactile paving strips, and metal utility covers along a curved sidewalk edge. Two pedestrians walk away across a white-striped crosswalk toward the center of the frame,
+    while a silver hatchback moves rightward on the far lane. Traffic lights hang overhead, one displaying red. Bare trees line the median, and distant buildings fade into the horizon.
+    The scene is still except for the visible motion of the car, bathed in bright, even daylight that casts soft shadows and highlights clean architectural lines.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_002
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_002.png
+  prompt: A first-person view of a quiet European street corner bathed in warm sunlight, where cobblestone pavement curves gently between tall, ornate buildings with wrought-iron balconies
+    and shuttered windows. The architecture features beige stone facades, decorative cornices, and large ground-floor display windows, some flanked by potted plants. Shadows stretch
+    across the street from the right, cast by late afternoon sun under a clear blue sky. A lone pedestrian walks away on the sidewalk to the right, carrying bags, while a bicycle leans
+    against a building on the left. Street lamps and bollards line the path, and distant rooftops fade into the horizon, creating depth without motion or clutter.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_003
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_003.png
+  prompt: A first-person view of a historic European plaza centered on an ornate, multi-tiered stone fountain with flowing water cascading into its basin. The fountain features sculpted
+    figures and decorative carvings, surrounded by numerous pigeons resting on the wet cobblestones and fountain edges. Tall sandstone buildings with wrought-iron balconies and shuttered
+    windows frame the square, while a church tower with a clock face rises in the background. The overcast sky casts diffuse, even light across the scene, highlighting the damp texture
+    of the pavement and the aged patina of the architecture. The observer remains fixed, capturing the stillness of the space punctuated only by the gentle motion of falling water.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_004
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_004.png
+  prompt: A first-person view of a wide urban street from inside a vehicle, looking straight ahead through the windshield at an intersection marked by red traffic lights and green street
+    signs reading "4th Ave." The dashboard is visible in the foreground, featuring analog gauges with white numerals on black faces, flanked by air vents and trim. Outside, multi-story
+    buildings line both sides — modern glass-and-steel structures to the left, older brick facades to the right — with sidewalks, lampposts, and parked cars along the curbs. The road
+    surface is smooth asphalt with crisp white lane markings, stretching toward a distant vanishing point under bright, even daylight. No motion or people are visible; the scene is static,
+    clean, and architecturally ordered.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_005
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_005.png
+  prompt: A first-person view of a vast cobblestone plaza centered on an ornate equestrian statue atop a carved stone pedestal, flanked by symmetrical classical buildings with arched
+    ground floors and uniform windows under slate roofs. The sky is pale blue with scattered clouds, casting soft daylight across the scene. Pigeons rest on the pavement in the foreground,
+    while two pedestrians stroll near the statue’s iron fence. Behind the monument, a grand neoclassical building with columns and sculptural reliefs anchors the background. Trees line
+    the sides of the square, their green foliage contrasting with the beige stone architecture. The atmosphere is calm and open, with no visible motion beyond the stillness of the statues
+    and the quiet presence of distant figures.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_006
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_006.png
+  prompt: A first-person view of a rain-drenched urban street flanked by multi-story brick buildings with illuminated signage for pubs and shops, where the wet asphalt mirrors the warm
+    glow of streetlamps and vehicle headlights. The scene is defined by slick, reflective surfaces, dark building facades, and visible raindrops creating ripples in puddles along the
+    curb. Cars are positioned along the roadway, their taillights casting red reflections on the glistening pavement, while pedestrians holding umbrellas walk along the sidewalk to the
+    left. The atmosphere is moody and atmospheric, with overcast skies and diffused lighting enhancing the sense of dampness and quiet activity in this cityscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_007
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_007.png
+  prompt: A first-person view of a sunlit urban intersection framed by multi-story brick and stone apartment buildings with external fire escapes and large rectangular windows. The scene
+    features a paved asphalt road marked with white crosswalk stripes and directional arrows, flanked by concrete sidewalks and metal utility poles bearing traffic signals and pedestrian
+    crossing signs. A silver sedan and a blue hatchback are parked along the curb near the corner building, while leafy green trees line both sides of the street under a pale blue sky
+    with faint wisps of cloud. The lighting is bright and even, casting soft shadows that emphasize the textures of weathered masonry, smooth pavement, and metallic fixtures throughout
+    the static streetscape.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_008
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_008.png
+  prompt: A first-person view of a sleek modern building entrance with expansive floor-to-ceiling glass panels framed by brushed metal columns, revealing a minimalist interior with recessed
+    lighting and polished stone floors. Two transparent revolving doors stand at the threshold, their curved glass reflecting the bright daylight. A wide concrete sidewalk stretches
+    forward, where a solitary figure in a dark suit walks away toward the distant street, carrying a briefcase. A parked silver sedan rests near the curb under clear skies, while tall
+    urban structures line the background, their facades catching soft sunlight. The scene is still, bathed in crisp midday light, emphasizing clean lines, reflective surfaces, and open
+    urban space.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_009
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_009.png
+  prompt: A first-person view of a towering glass skyscraper rising sharply into a vivid blue sky, its angular facade composed of reflective panels and geometric steel framing that catches
+    bright sunlight near the midsection. The base features polished granite cladding and large transparent windows revealing interior structural elements, while a cantilevered canopy
+    extends over the entrance plaza. Three distant figures stand on the paved foreground to the right, near two parked vehicles—one yellow, one dark—under scattered wispy clouds. The
+    scene is bathed in clear daylight with high contrast between the building’s metallic sheen and the deep azure atmosphere, emphasizing verticality and modern architectural precision
+    from a fixed, ground-level vantage point.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_010
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_010.png
+  prompt: A first-person view of a wet, paved night market aisle flanked by temporary vendor stalls and metal frames, where the slick ground reflects the warm glow of overhead string
+    lights and a single bulb illuminating a cooking station. To the left, a figure stands at a wooden counter preparing food, with visible steam drifting upward from pots and a charcoal
+    grill. Further down the path, another person walks away into the distance, their silhouette framed by the receding row of lights. The atmosphere is damp and dim, defined by the contrast
+    between the deep blue night sky and the artificial illumination casting long reflections on the textured pavement.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_011
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_011.png
+  prompt: A first-person view of a rain-slicked urban street at twilight, where wet asphalt and pavement mirror the glow of streetlamps, neon signs, and vehicle headlights. To the left,
+    brick buildings with large glass storefronts line the sidewalk, where pedestrians walk under red, blue, and yellow umbrellas, their reflections shimmering on the glossy ground. On
+    the right, modern and traditional facades frame the road, occupied by a black taxi and a sedan with illuminated headlights. The sky is overcast and gray, casting diffuse ambient
+    light that enhances the saturation of artificial illumination. Raindrops visibly strike the surface, creating concentric ripples in puddles, while distant traffic lights and building
+    windows add depth to the receding perspective.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_012
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_012.png
+  prompt: A first-person view from an elevated construction site shows two workers in orange vests and yellow hard hats handling steel beams on a concrete floor grid, with sparks flying
+    from cutting activity. A large yellow tower crane dominates the mid-ground, hoisting a steel bundle against a clear blue sky. To the left, rough concrete walls and rebar cages frame
+    the scene, while the background reveals a mix of modern high-rises under construction and older brick buildings along a sunlit street where vehicles are parked. Dust rises near the
+    crane’s load, indicating active work, and the entire scene is bathed in bright daylight with sharp shadows defining structural edges and urban depth.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_013
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_013.png
+  prompt: A first-person view of a modern urban intersection framed by sleek glass-and-steel high-rises, their reflective surfaces catching soft daylight and casting subtle shadows across
+    the scene. The asphalt road stretches forward with crisp white lane markings and crosswalk stripes, leading to a lone pedestrian mid-stride in a light blue jacket and dark pants.
+    To the right, a silver sedan and white van are parked along the curb beside young green trees and black traffic poles. The atmosphere is calm and orderly, with clean lines, smooth
+    textures, and even illumination suggesting late morning or early afternoon under a clear sky.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_014
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_014.png
+  prompt: A first-person view of a rain-drenched urban street at night, where slick pavement mirrors the glow of streetlights and vehicle taillights in shimmering streaks of red, yellow,
+    and cyan. The observer remains fixed on the sidewalk, facing down the road as a lone figure with an umbrella walks ahead, their silhouette softened by falling rain. Storefronts line
+    both sides, their windows dark or faintly lit, while distant headlights pierce through the misty haze. Raindrops ripple across puddles in the foreground, and the air carries a hazy,
+    atmospheric diffusion from ambient light sources, creating a moody, reflective urban scene defined by wet surfaces and muted nocturnal tones.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_015
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_015.png
+  prompt: A first-person view from a wooden park bench facing a paved path that curves gently to the left, flanked by dense green trees and shrubs with textured bark and sunlit leaves.
+    A black vintage lamppost stands prominently in the mid-ground on a grassy island, casting a soft shadow under bright daylight. Beyond the foliage, a distant city skyline of glass
+    and steel skyscrapers rises against a pale blue sky, their reflective surfaces catching the sun. The scene is still and serene, with no visible movement, emphasizing the contrast
+    between natural tranquility in the foreground and urban density in the background.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_016
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_016.png
+  prompt: A first-person view of a wide urban roadway flanked by towering glass skyscrapers reflecting bright daylight, with a sleek blue sports car positioned in the right lane ahead,
+    its glossy paint catching sunlight and casting a sharp shadow on the asphalt. A silver sedan travels further ahead in the left lane, while blurred pedestrians appear along sidewalks
+    bordered by low concrete barriers. The road surface shows motion blur streaks radiating outward, suggesting speed, yet the observer remains fixed. Sunlight bathes the scene in high
+    contrast, highlighting metallic textures, clean architectural lines, and the polished finish of vehicles against the deep blue sky.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_017
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_017.png
+  prompt: A first-person view of a sunlit urban plaza dominated by a massive, intersecting concrete and steel sculpture, with polished metallic surfaces reflecting the bright sky and
+    surrounding glass-facade skyscrapers. The ground is paved with large, light-gray stone tiles arranged in a geometric pattern, interspersed with modern wooden benches and young, leafy
+    trees casting soft shadows. Several yellow taxis are parked along the street edge, and a few pedestrians are visible—one walking toward the left, another seated on a bench, and a
+    third standing near the right, holding a device. The atmosphere is clear and calm, with strong daylight enhancing the crisp lines of the architecture and the sculptural form.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_018
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_018.png
+  prompt: A first-person view of a grand classical building facade constructed from warm beige stone, featuring ornate carvings of cherubs and floral motifs above a row of tall, arched
+    windows with dark wooden frames. The architecture displays intricate detailing, including decorative cornices and sculpted reliefs, creating a textured surface that catches the bright
+    sunlight. To the right, a paved courtyard extends towards a simpler, white-walled structure in the background. A solitary blue sedan is parked near the distant building, and two
+    small figures stand further back on the pavement. The scene is bathed in clear daylight, casting distinct shadows that accentuate the architectural depth and stone grain.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_019
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_019.png
+  prompt: A first-person view of a vast, paved plaza leading toward a towering glass skyscraper with a reflective blue-tinted facade that mirrors the clear sky above. The building’s
+    base features recessed entryways and vertical concrete piers, flanked by low hedges and minimalist planters. Two parked cars rest near the entrance, while two distant figures walk
+    along the far edge of the plaza. Sunlight casts sharp, elongated shadows across the smooth stone ground, emphasizing the clean geometric lines and modern materials. The atmosphere
+    is calm and open, with no visible motion except for the subtle play of light on glass surfaces.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_city_020
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_city_020.png
+  prompt: A first-person view of a paved pathway winding through a lush green park, flanked by rows of mature trees casting dappled shadows on the ground. The path, bordered by neatly
+    trimmed grass and occasional flowerbeds, curves gently into the distance where more trees and open lawns are visible. Two individuals walk side by side further down the path, while
+    another person jogs closer to the foreground, all moving at their own pace. The scene is bathed in bright sunlight, highlighting the vibrant greenery and creating a serene, inviting
+    atmosphere. The perspective remains fixed, capturing the tranquil layout and natural beauty of the park.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_city_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_001
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_001.png
+  prompt: A first-person view of a deep, rugged canyon where a turbulent river flows rapidly between towering rock walls. The water churns white as it rushes over submerged boulders,
+    carving a path through the steep, craggy terrain. Massive cliffs rise vertically on both sides, composed of fractured brown and gray stone with patches of green moss and sparse coniferous
+    trees clinging to ledges. The scene is illuminated by bright daylight, casting sharp shadows that accentuate the rough textures of the rock faces. In the immediate foreground, jagged
+    rocks frame the bottom of the view, anchoring the perspective high above the rushing current.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_001.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_002
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_002.png
+  prompt: A first-person view of a vast, flat grassland under a massive, turbulent supercell storm, where dark, swirling cloud textures dominate the upper visual field and intense lightning
+    bolts fracture the sky. The ground is covered in low, dark vegetation that stretches toward a distant horizon obscured by heavy rain curtains and atmospheric haze. A solitary human
+    silhouette stands motionless in the immediate foreground, facing the approaching weather system. The lighting is dramatic and high-contrast, with bright electrical discharges illuminating
+    the dense cloud base and casting a gloomy, ominous atmosphere over the expansive, open terrain.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_002.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_003
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_003.png
+  prompt: A first-person view of a narrow, muddy trail winding through a dense, rain-drenched tropical forest, where broad palm fronds and ferns crowd the path on both sides. Rain falls
+    visibly in vertical streaks, glistening on wet leaves and saturating the earthy ground littered with fallen branches and decaying foliage. The canopy overhead filters soft, diffused
+    light, creating a misty, humid atmosphere that blurs distant tree trunks into a green-gray haze. The scene is static except for the continuous descent of raindrops, emphasizing the
+    stillness of the observer anchored within this lush, water-heavy environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_003.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_004
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_004.png
+  prompt: A first-person view of an expansive golden savanna under a pale blue sky, where dry grasses ripple in the wind and scattered acacia trees dot the horizon. In the midground,
+    a herd of zebras moves leftward across the frame, their striped coats contrasting with the ochre terrain, while a small group of giraffes stands still near a lone tree on the right,
+    their long necks silhouetted against the open plain. Dust hangs faintly in the air behind the zebras, suggesting recent motion. The scene is bathed in bright, even daylight, emphasizing
+    the texture of the grass and the spatial depth between foreground animals and distant treeline.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_004.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_005
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_005.png
+  prompt: A first-person view looking directly upward into a dense canopy of autumn trees, where thick dark trunks radiate outward from the center like spokes on a wheel, framing a bright
+    blue sky. The foliage displays a vibrant mix of fiery reds, burnt oranges, and golden yellows, creating a textured ceiling that filters the intense sunlight. Several loose maple
+    leaves are suspended in mid-air against the light, appearing frozen in their descent through the crisp atmosphere. The scene is defined by the high contrast between the shadowed
+    bark and the brilliant, sun-drenched leaves, capturing a static moment of natural beauty with a clear focus on the vertical depth of the forest.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_005.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_006
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_006.png
+  prompt: A first-person view of a narrow dirt hiking trail winding through a dense deciduous forest, flanked by tall trees with rough, textured bark and a canopy of vibrant green leaves.
+    The ground is uneven, covered with dry brown leaves, exposed roots, and scattered rocks that disrupt the path's surface. Sunlight filters through the overhead foliage, casting dappled
+    patterns of light and shadow across the earth and lower vegetation. The scene is static and serene, with the path leading straight ahead into the deeper woods, creating a sense of
+    enclosed natural depth defined by the surrounding trunks and lush undergrowth.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_006.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_007
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_007.png
+  prompt: A first-person view of a pristine alpine lake bordered by jagged, snow-capped mountain peaks under a bright blue sky with wispy clouds. The water is exceptionally still, creating
+    a near-perfect mirror reflection of the rugged terrain and white summits above. Scattered chunks of floating ice drift gently on the surface near the rocky shoreline, contrasting
+    with the deep blue hue of the water. The foreground consists of uneven, dark stones and patches of melting snow along the bank. Sunlight illuminates the high-altitude landscape,
+    highlighting the textures of the rock faces and the crisp clarity of the atmosphere surrounding the frozen peaks.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_007.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_008
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_008.png
+  prompt: A first-person view of a vast, open field dominated by tall, golden-green grasses swaying in the wind, creating visible waves and texture across the landscape. The foreground
+    is filled with dense, sunlit stalks bending uniformly, while the mid-ground extends into a flat, expansive plain that meets a distant horizon line. Above, a bright blue sky is scattered
+    with fluffy white cumulus clouds, casting soft shadows over the rolling terrain. In the far distance, low-lying hills and a thin band of dark trees define the edge of the visible
+    world, all under clear, natural daylight.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_008.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_009
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_009.png
+  prompt: A first-person view of a damp forest floor covered in vibrant green moss, scattered with dry brown oak leaves and various fungal growths. In the immediate foreground, a cluster
+    of pale beige mushrooms with slender stems rises centrally, flanked to the left by smaller orange-capped fungi and to the right by a distinct red mushroom cap. A shelf-like bracket
+    fungus with concentric gray and white rings grows from a decaying log in the lower right corner. The background blurs into a dense array of vertical tree trunks and soft foliage,
+    creating a shallow depth of field that emphasizes the detailed textures of the moss and damp wood under diffused natural lighting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_009.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_010
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_010.png
+  prompt: A first-person view of a shallow, clear stream winding through a dense, verdant forest, with moss-covered rocks lining the banks and scattered across the streambed. Tall trees
+    with thick trunks rise on both sides, their leafy canopies filtering soft, diffused daylight that illuminates the water’s gentle flow over smooth stones. Ferns and undergrowth thrive
+    along the damp soil, while patches of vibrant green moss cling to boulders and fallen logs. The scene is still except for the visible movement of water rippling downstream, creating
+    a tranquil, immersive woodland atmosphere defined by rich textures, layered greens, and natural serenity.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_010.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_011
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_011.png
+  prompt: A first-person view of a narrow dirt path winding through a dense, sun-dappled forest, where tall oak trees with textured bark rise on either side, their branches forming a
+    leafy canopy overhead. The ground is scattered with fallen autumn leaves in shades of brown and orange, interspersed with patches of green moss and low-lying shrubs. Sunlight filters
+    through the foliage, casting soft shadows and illuminating sections of the trail ahead. The scene is still and quiet, with no visible movement except for the subtle play of light
+    across the forest floor. The path recedes into the distance, flanked by thick undergrowth and mature trees, creating a sense of depth and enclosure within the woodland setting.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_011.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_012
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_012.png
+  prompt: A first-person view of a narrow dirt path winding through a dense, sun-dappled forest, where tall trees with moss-covered trunks rise on both sides to form a leafy green canopy
+    overhead. The ground is carpeted with ferns, shrubs, and fallen branches, while patches of sunlight filter through the foliage, casting soft shadows across the trail. The air appears
+    still and humid, with no visible movement except for the gentle sway of leaves in an unseen breeze. The scene is rich in texture—rough bark, velvety moss, crumbly soil—and bathed
+    in natural daylight that enhances the vibrant greens and earthy browns of this secluded woodland corridor.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_012.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_013
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_013.png
+  prompt: A first-person view of a powerful waterfall cascading down a moss-covered rock face into a vibrant turquoise pool, surrounded by dense tropical vegetation including ferns and
+    tall palms. The water crashes with visible force, creating white foam and mist at the base where it meets the clear, rippling stream. Large, wet boulders line the immediate foreground,
+    partially submerged in the shallow, flowing water. The scene is illuminated by soft, diffused daylight filtering through the thick canopy above, highlighting the lush green textures
+    and the dynamic movement of the falling water against the static, rugged cliffside.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_013.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_014
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_014.png
+  prompt: A first-person view of a vast, rolling grassland stretching toward a distant horizon under a dynamic sky filled with scattered cumulus clouds. Golden-brown grasses dominate
+    the foreground, swaying gently in an unseen breeze, their feathery tips catching soft daylight. The terrain undulates subtly, revealing no paths, structures, or human traces. Above,
+    numerous small dark specks—birds—are suspended mid-flight across the blue expanse, adding life to the open atmosphere. Lighting is even and natural, suggesting late morning or early
+    afternoon, with shadows minimal and diffuse. The scene conveys stillness punctuated only by the implied motion of wind through grass and birds aloft, framed from a fixed, ground-level
+    vantage point.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_014.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_015
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_015.png
+  prompt: A first-person view of a snow-covered forest path flanked by dense evergreen and deciduous trees heavily laden with fresh white snow. The ground is blanketed in smooth, undisturbed
+    powder except for faint parallel tracks receding into the distance, suggesting prior passage. Sunlight filters weakly through the canopy, casting soft blue-gray shadows and illuminating
+    frost-laden branches that arch overhead. The sky above is pale and overcast, diffusing light evenly across the scene. Textures range from rough bark to crystalline snow clinging
+    to needles and twigs. No motion is present; the air appears still, cold, and silent, emphasizing the静谧 of a winter woodland at rest.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_015.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_016
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_016.png
+  prompt: A first-person view inside a vast, sculpted ice cave where translucent blue walls curve overhead in frozen waves, their surfaces etched with striations and bubbles that catch
+    the diffused light filtering from distant openings. The ground beneath is a mix of wet gravel, scattered ice shards, and shallow puddles reflecting the cavern’s cool glow. In the
+    mid-distance, a solitary human figure stands silhouetted against the deeper tunnel ahead, emphasizing the scale of the icy architecture. No motion is visible; the scene is still,
+    defined by crystalline textures, layered depth, and an atmosphere of serene, glacial cold.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_016.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_017
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_017.png
+  prompt: A first-person view of a serene alpine lake at dawn, where jagged mountain peaks rise symmetrically across the water’s edge, their snow-dusted ridges mirrored perfectly in
+    the glassy surface. A thin veil of mist hovers just above the lake, softening the transition between water and forested slopes. The foreground is strewn with smooth, dark stones
+    and pebbles along the shore, interspersed with tufts of green grass. Dense evergreen forests cloak the lower mountain flanks on both sides, while the sky glows with pastel hues of
+    pink and orange near the horizon, fading into pale blue overhead. The scene is utterly still, with no visible motion except the subtle drift of fog.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_017.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_018
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_018.png
+  prompt: A first-person view of a vast, frozen seascape dominated by a large, fractured ice floe stretching across the foreground. The ice surface is textured with ridges, cracks, and
+    scattered snowdrifts, contrasting sharply with the deep blue, calm ocean water surrounding it. In the middle distance, a massive, jagged iceberg rises prominently from the sea, its
+    white and pale blue facets catching the bright sunlight. The horizon is lined with faint, distant landforms or ice shelves under a clear, pale blue sky with wispy cirrus clouds.
+    The scene is static, bathed in crisp daylight, emphasizing the stark beauty and stillness of the polar environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_018.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_019
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_019.png
+  prompt: A first-person view of a vast, arid volcanic landscape characterized by jagged ridges and a prominent crater-like depression in the mid-ground. The terrain is composed of dark,
+    rough-textured basalt rock and loose scree, with sparse, dry vegetation clinging to the foreground slopes. Rolling hills and distant mountain ranges stretch toward a hazy horizon
+    under a pale blue sky with thin, scattered clouds. Shadows cast by the uneven topography suggest bright, directional sunlight, highlighting the intricate geological formations and
+    deep crevices. The scene is entirely static, devoid of any visible movement or life, emphasizing the desolate, timeless nature of this rugged environment.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_019.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5
+- case_id: hard__outdoor_nature_020
+  split: hard
+  image_path: data/SANA-WM-Bench/images/outdoor_nature_020.png
+  prompt: A first-person view of a vast volcanic landscape dominated by dark, solidified lava flows stretching toward distant mountain ridges under a pale blue sky. The foreground features
+    jagged, black basaltic rock formations interspersed with patches of gray ash and soil, while multiple plumes of white steam rise steadily from fissures across the midground, indicating
+    residual geothermal activity. Faint orange glows are visible within some cracks, suggesting lingering heat beneath the cooled surface. The terrain slopes gently upward toward rugged,
+    barren hills in the background, their surfaces textured with erosion patterns and sparse vegetation. Lighting is bright and even, casting soft shadows that accentuate the rough topography
+    and layered depth of the scene.
+  camera_path: data/SANA-WM-Bench/benchmark_v2_hard_60s/sanawm_export_v2/outdoor_nature_020.npz
+  height: 544
+  width: 960
+  fps: 16
+  calibration_hw:
+  - 720
+  - 1280
+  num_frames: 961
+  seed: 20260930
+  camera_scale: 0.5

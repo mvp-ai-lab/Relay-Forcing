@@ -1,0 +1,35 @@
+# torchrun --nproc_per_node=8 train.py --config projects/relay_forcing/configs/ablations/dmd_4step/gt_history_teacher.yaml
+
+script: projects.relay_forcing.train_wan_bidirectional_relay_continuation
+run_name: wan-gt-history-teacher
+family: wan2.2-ti2v-5b
+dataset: data/wan2.2-ti2v-5b-229f
+student: runs/wan-stage1-continuation/exports/step-00003300/ema
+layout:
+  sink: 1
+  recent: 3
+  chunk: 3
+  stride: 4
+  group_latents: null
+trainable_parts: [trunk, camera]
+fitting: {type: condition_dropout, full: 0.8, no_camera: 0.1, 'null': 0.1}
+negative_prompt: ''
+time_shift: 5.0
+optim: {lr: 2.0e-06, betas: [0.9, 0.999], weight_decay: 0.0, eps: 1.0e-08, fused: true}
+schedule:
+  warmup_steps: 0
+  total_steps: 1200
+  min_lr_ratio: 0.0
+training_steps: 1200
+global_batch_size: 64
+micro_batch_size: 4
+ema_decay: 0.995
+max_grad_norm: 1.0
+fsdp: {enabled: true, param_dtype: bfloat16, reduce_dtype: float32, cpu_offload: false, shard_size: null}
+grad_checkpointing: true
+seed: 20260928
+log_interval: 10
+save_interval: 100
+val_interval: 100
+eval_cases: projects/relay_forcing/configs/eval/wan_15s.yaml
+early_stop_hours: null
